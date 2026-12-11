@@ -8,162 +8,157 @@
 </head>
 <body>
 
-  <!-- Top Navigation -->
-  <header class="navbar">
-    <div class="nav-inner">
-      <a href="#home" class="brand">CSA30203 <span>E-Portfolio</span></a>
-      <nav aria-label="Primary Navigation">
-        <ul class="nav-links">
-          <li><a href="#about">Background</a></li>
-          <li><a href="#exploration">Careers</a></li>
-          <li><a href="#selected-career">Selected Role</a></li>
-          <li><a href="#future">Future</a></li>
-          <li><a href="#skills">Skills &amp; Gaps</a></li>
-          <li><a href="#plan">Plan</a></li>
-          <li><a href="#reflection">Reflection</a></li>
-          <li><a href="#evidence">Evidence</a></li>
-        </ul>
-      </nav>
+  <!-- NAVIGATION BAR -->
+  <nav aria-label="Primary Navigation">
+    <div class="nav__inner">
+      <a href="#about-me" class="personal__logo">Akmal Hazim · CSA30203</a>
+      <ul class="nav__link--list">
+        <li><a href="#about-me" class="nav__link--anchor link__hover-effect">a) Background</a></li>
+        <li><a href="#exploration" class="nav__link--anchor link__hover-effect">b) Careers</a></li>
+        <li><a href="#selected-career" class="nav__link--anchor link__hover-effect">c) Selected</a></li>
+        <li><a href="#future" class="nav__link--anchor link__hover-effect">d) Future</a></li>
+        <li><a href="#skills" class="nav__link--anchor link__hover-effect">e) Gaps</a></li>
+        <li><a href="#plan" class="nav__link--anchor link__hover-effect">f) Plan</a></li>
+        <li><a href="#reflection" class="nav__link--anchor link__hover-effect">g) Reflection</a></li>
+        <li><a href="#evidence" class="nav__link--anchor nav__link--anchor--primary">h) Evidence</a></li>
+      </ul>
     </div>
-  </header>
+  </nav>
 
   <main class="container">
 
-    <!-- Hero Banner -->
-    <section id="home" class="hero card">
-      <div class="badge">CSA30203 Special Topics in Computer Network Security · Individual E-Portfolio</div>
-      <h1>Muhammad Akmal Hazim Bin Elmi</h1>
-      <p class="subtitle">
-        Bachelor of Computer Science (Computer Network Security) with Honours · Universiti Sultan Zainal Abidin (UniSZA)
-      </p>
-      <p class="lead">
-        Aspiring to apply network and infrastructure security in dynamic, international operational environments—specifically <strong>airports</strong> and <strong>cruise ships / maritime operations</strong>.
-      </p>
-    </section>
-
-    <!-- Section (a): Academic Background, Interests and Career Direction -->
-    <section id="about" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section A</span>
-        <h2>My Academic Background, Interests &amp; Career Direction</h2>
+    <!-- SECTION (a): ACADEMIC BACKGROUND, INTERESTS AND CAREER DIRECTION -->
+    <section id="about-me" class="portfolio-block">
+      <div class="about-me__info--container">
+        <div class="about-me__picture--mask">
+          <!-- Replace with <img src="profile.jpg" alt="Muhammad Akmal Hazim" class="about-me__picture" /> once uploaded -->
+          <span class="avatar-fallback">MAH</span>
+        </div>
+        <h1 class="about-me__info--title">Muhammad Akmal Hazim Bin Elmi</h1>
+        <p class="about-me__subtitle">
+          B.Sc. in Computer Network Security · Fakulti Informatik dan Komputeran (FIK), UniSZA
+        </p>
+        <p class="about-me__info--para">
+          I am drawn to working in dynamic, international operational environments—especially <strong>airports</strong> and <strong>cruise ships</strong>—applying network security to keep live infrastructure resilient, segmented, and dependable.
+        </p>
+        <div class="about-me__links">
+          <a href="https://www.linkedin.com/in/muhammad-akmal-hazim-021499277" target="_blank" rel="noopener noreferrer" class="pill-link">
+            LinkedIn Profile
+          </a>
+          <a href="#evidence" class="pill-link">
+            Evidence &amp; CV (Coming Soon)
+          </a>
+        </div>
       </div>
+
+      <span class="section__eyebrow">Section A</span>
+      <h2 class="section__title">My Academic Background, Interests &amp; Career Direction</h2>
       <div class="grid-2">
-        <div class="sub-card">
+        <div class="pastel-card">
           <h3>Academic Background</h3>
           <ul>
-            <li><strong>Current Programme:</strong> Bachelor of Computer Science (Computer Network Security), Faculty of Informatics and Computing (FIK), UniSZA (Kampus Besut).</li>
-            <li><strong>Prior Qualification:</strong> Diploma in Computing / IT.</li>
-            <li><strong>Relevant Coursework &amp; Labs:</strong> Network Security, IoT Prototyping (ESP32 / Arduino), Network Simulation (OMNeT++), Cisco Packet Tracer, Linux &amp; Security Labs (TryHackMe, OverTheWire).</li>
+            <li><strong>Degree Programme:</strong> Bachelor of Computer Science (Computer Network Security), UniSZA (Kampus Besut).</li>
+            <li><strong>Prior Study:</strong> Diploma background prior to undergraduate network security studies.</li>
+            <li><strong>Labs &amp; Projects:</strong> OMNeT++ network simulations, Cisco Packet Tracer, IoT prototyping (ESP32 / Arduino), TryHackMe &amp; OverTheWire practice, and FYP on Smart Port Vessel Data Security Using ML-DSA and SIEM-Based Security Monitoring.</li>
           </ul>
         </div>
-        <div class="sub-card">
-          <h3>Interests, Skills &amp; Initial Career Direction</h3>
+        <div class="pastel-card">
+          <h3>Interests &amp; Career Direction</h3>
           <ul>
-            <li><strong>Computing &amp; Operational Interests:</strong> Network infrastructure, security monitoring (SIEM), post-quantum data integrity, and multimedia/visual communication.</li>
-            <li><strong>Existing Technical &amp; Personal Skills:</strong> Basic routing/switching, packet &amp; log analysis, Python scripting, hardware prototyping, event/project coordination, and teamwork.</li>
-            <li><strong>Work Environment &amp; Aspiration:</strong> Aiming to work overseas in non-traditional, high-availability operational hubs—especially <strong>airports</strong> and <strong>cruise vessels</strong>—where IT and network security keep live operations running safely.</li>
+            <li><strong>Preferred Environments:</strong> Overseas roles in non-traditional, high-availability hubs such as <strong>airports</strong> and <strong>cruise ships</strong> rather than routine desk-bound coding.</li>
+            <li><strong>Technical &amp; Personal Strengths:</strong> Network fundamentals, security monitoring &amp; cryptography concepts, event/committee coordination, and visual/multimedia presentation.</li>
+            <li><strong>Career Direction:</strong> Build toward a <strong>Network Security Engineer</strong> role supporting real-world transport and maritime infrastructure.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- Section (b): Career Exploration (At Least Three Pathways) -->
-    <section id="exploration" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section B</span>
-        <h2>Career Exploration (Three Security-Related Pathways)</h2>
-      </div>
+    <!-- SECTION (b): CAREER EXPLORATION -->
+    <section id="exploration" class="portfolio-block">
+      <span class="section__eyebrow">Section B</span>
+      <h2 class="section__title">Career Exploration (Three Security-Related Pathways)</h2>
       <div class="grid-3">
-        <!-- Career 1 -->
-        <article class="sub-card">
+        <article class="pastel-card">
           <h3>1. Network Security Engineer</h3>
-          <p><strong>Main Responsibilities:</strong> Design, configure, and secure firewalls, routers, switches, VPNs, and segmented networks; enforce access policies and protect operational traffic.</p>
-          <p><strong>Technical Skills:</strong> TCP/IP, VLAN segmentation, firewalls/IDS/IPS, routing &amp; switching, VPN/encryption protocols, network monitoring.</p>
-          <p><strong>Personal Skills:</strong> Analytical troubleshooting, calm under operational pressure, clear documentation, cross-team communication.</p>
-          <p><strong>Qualifications / Certs:</strong> B.Sc. in Computer Network Security; CompTIA Network+, CompTIA Security+, Cisco CCNA / CCNP Security.</p>
-          <p><strong>Possible Industries:</strong> Aviation &amp; Airports, Maritime &amp; Cruise Lines, Telecommunications, Energy/Offshore, Healthcare.</p>
-          <p><strong>Career Progression:</strong> Junior Network/Security Technician &rarr; Network Security Engineer &rarr; Senior Infrastructure Security Architect.</p>
+          <p><strong>Responsibilities:</strong> Secure routers, switches, firewalls, VPNs, and segmented networks; protect operational and passenger/crew traffic.</p>
+          <p><strong>Technical Skills:</strong> TCP/IP, VLANs, firewalls/IDS/IPS, routing &amp; switching, encryption/VPNs, traffic monitoring.</p>
+          <p><strong>Personal Skills:</strong> Calm troubleshooting, structured documentation, team coordination.</p>
+          <p><strong>Qualifications / Certs:</strong> B.Sc. in Computer Network Security; CompTIA Network+, CompTIA Security+, Cisco CCNA.</p>
+          <p><strong>Industries:</strong> Airports &amp; Aviation, Cruise Lines &amp; Maritime, Offshore/Energy, Healthcare, Enterprise IT.</p>
+          <p><strong>Progression:</strong> Junior Network/Security Engineer &rarr; Network Security Engineer &rarr; Infrastructure Security Architect.</p>
         </article>
 
-        <!-- Career 2 -->
-        <article class="sub-card">
-          <h3>2. SOC Analyst (Security Operations)</h3>
-          <p><strong>Main Responsibilities:</strong> Monitor SIEM alerts, analyze network and endpoint logs, triage security anomalies, investigate incidents, and escalate threats.</p>
-          <p><strong>Technical Skills:</strong> SIEM platforms (Splunk, Wazuh, Elastic), log analysis, MITRE ATT&amp;CK mapping, packet inspection (Wireshark), Linux/Windows fundamentals.</p>
-          <p><strong>Personal Skills:</strong> Attention to detail, pattern recognition, structured reporting, adaptability to shift rotations.</p>
-          <p><strong>Qualifications / Certs:</strong> B.Sc. in Cybersecurity/Network Security; CompTIA Security+, CompTIA CySA+, Blue Team Level 1 (BTL1).</p>
-          <p><strong>Possible Industries:</strong> Aviation Operations, Maritime/Port Authorities, Managed Security Service Providers (MSSPs), Finance, Healthcare.</p>
-          <p><strong>Career Progression:</strong> Tier 1 SOC Analyst &rarr; Tier 2 Incident Responder &rarr; Tier 3 Threat Hunter / SOC Lead.</p>
+        <article class="pastel-card">
+          <h3>2. SOC Analyst</h3>
+          <p><strong>Responsibilities:</strong> Monitor SIEM alerts, investigate network and log anomalies, triage incidents, and escalate threats.</p>
+          <p><strong>Technical Skills:</strong> SIEM tools, log analysis, MITRE ATT&amp;CK, packet analysis, Linux &amp; Windows basics.</p>
+          <p><strong>Personal Skills:</strong> Attention to detail, analytical focus, clear incident reporting, shift adaptability.</p>
+          <p><strong>Qualifications / Certs:</strong> B.Sc. in Network Security; CompTIA Security+, CompTIA CySA+, Blue Team fundamentals.</p>
+          <p><strong>Industries:</strong> Aviation &amp; Transport Hubs, Maritime Security, MSSPs, Financial &amp; Critical Infrastructure.</p>
+          <p><strong>Progression:</strong> Tier 1 SOC Analyst &rarr; Tier 2 Incident Responder &rarr; Threat Hunter / SOC Lead.</p>
         </article>
 
-        <!-- Career 3 -->
-        <article class="sub-card">
+        <article class="pastel-card">
           <h3>3. Security / System Administrator</h3>
-          <p><strong>Main Responsibilities:</strong> Harden servers and endpoints, manage Identity and Access Management (IAM), apply security patches, maintain backups, and ensure system uptime.</p>
-          <p><strong>Technical Skills:</strong> Windows Server &amp; Linux administration, Active Directory/IAM, endpoint protection, virtualization, backup &amp; disaster recovery.</p>
-          <p><strong>Personal Skills:</strong> Reliability, methodical planning, user support communication, accountability.</p>
-          <p><strong>Qualifications / Certs:</strong> B.Sc. in IT/Network Security; CompTIA Security+, Microsoft Azure/Windows Server certs, RHCSA.</p>
-          <p><strong>Possible Industries:</strong> Cruise Ships (Onboard IT Officer), Airports, Hospitals, Hospitality &amp; Transport Hubs.</p>
-          <p><strong>Career Progression:</strong> IT Support / Junior SysAdmin &rarr; Security/Systems Administrator &rarr; IT Infrastructure Manager.</p>
+          <p><strong>Responsibilities:</strong> Harden servers and endpoints, manage access controls, patch systems, and maintain high availability.</p>
+          <p><strong>Technical Skills:</strong> Linux/Windows server hardening, IAM/access control, virtualization, patching &amp; backups.</p>
+          <p><strong>Personal Skills:</strong> Reliability, methodical planning, user communication, accountability.</p>
+          <p><strong>Qualifications / Certs:</strong> B.Sc. in IT/Network Security; CompTIA Security+, server/cloud administration credentials.</p>
+          <p><strong>Industries:</strong> Cruise Ships (Onboard IT), Airports, Hospitals, Hospitality &amp; Regional Hubs.</p>
+          <p><strong>Progression:</strong> IT / Security Administrator &rarr; Senior Systems Engineer &rarr; IT Infrastructure Manager.</p>
         </article>
       </div>
     </section>
 
-    <!-- Section (c): Selected Career & Relevance to Network Security -->
-    <section id="selected-career" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section C</span>
-        <h2>My Selected Career &amp; Its Relevance to Network Security</h2>
-      </div>
-      <div class="highlight-box">
-        <h3>Selected Pathway: Network Security Engineer (Focused on Airport &amp; Maritime/Cruise Infrastructure)</h3>
-        <p><em>(Tip: Replace or refine this if you decide to lock in SOC Analyst instead.)</em></p>
+    <!-- SECTION (c): SELECTED CAREER AND ITS RELEVANCE TO NETWORK SECURITY -->
+    <section id="selected-career" class="portfolio-block">
+      <span class="section__eyebrow">Section C</span>
+      <h2 class="section__title">My Selected Career &amp; Its Relevance to Network Security</h2>
+      <div class="selected-banner">
+        <h3>Selected Career: Network Security Engineer</h3>
+        <p>Focused on securing operational networks in international environments—especially <strong>airports</strong> and <strong>cruise ships</strong>.</p>
       </div>
       <div class="grid-2">
-        <div class="sub-card">
-          <h3>Why I Selected This Career &amp; Fit</h3>
+        <div class="pastel-card">
+          <h3>Why I Selected This Role &amp; Fit</h3>
           <ul>
-            <li><strong>Alignment with Interests:</strong> Combines hands-on network architecture with my goal of working overseas in vibrant, real-world transport hubs like <strong>airports</strong> and <strong>cruise ships</strong> rather than purely desk-bound coding.</li>
-            <li><strong>Link to Academic Background:</strong> Directly builds on my UniSZA Computer Network Security degree, OMNeT++ routing evaluations, Cisco Packet Tracer labs, and my Final Year Project on <em>Smart Port Vessel Data Security Using ML-DSA and SIEM-Based Security Monitoring</em>.</li>
+            <li><strong>Matches My Real Goal:</strong> Lets me work in live, international operational environments like airports and cruise ships while keeping network security at the core of the job.</li>
+            <li><strong>Connects to My Degree &amp; FYP:</strong> Builds directly on my Computer Network Security coursework, OMNeT++ and Packet Tracer work, and my FYP on Smart Port Vessel Data Security Using ML-DSA and SIEM-Based Security Monitoring.</li>
           </ul>
         </div>
-        <div class="sub-card">
-          <h3>Relevance to Network Security &amp; Responsibilities</h3>
+        <div class="pastel-card">
+          <h3>Network Security Relevance &amp; Duties</h3>
           <ul>
-            <li><strong>Network Segmentation:</strong> Isolating safety-critical operational networks (flight/terminal operations or ship navigation/bridge systems) from passenger Wi-Fi, vendor portals, and corporate traffic.</li>
-            <li><strong>Secure Connectivity &amp; Data Integrity:</strong> Protecting remote/satellite links (vital on cruise vessels) and ground-to-air or terminal communications via encrypted tunnels and strong authentication.</li>
-            <li><strong>Perimeter Defense &amp; Availability:</strong> Configuring firewalls, intrusion prevention, and redundant links to prevent outages in 24/7 environments.</li>
+            <li><strong>Network Segmentation:</strong> Separating critical operational systems from passenger/guest Wi-Fi, vendor links, and general traffic.</li>
+            <li><strong>Secure Links &amp; Access:</strong> Protecting satellite/maritime and airport communications with strong encryption, VPNs, and access control.</li>
+            <li><strong>Resilience &amp; Uptime:</strong> Maintaining firewall policies, intrusion defenses, and reliable links where downtime disrupts operations.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- Section (d): Future Prospects and Emerging Developments -->
-    <section id="future" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section D</span>
-        <h2>Future Prospects &amp; Emerging Developments</h2>
-      </div>
+    <!-- SECTION (d): FUTURE PROSPECTS AND EMERGING DEVELOPMENTS -->
+    <section id="future" class="portfolio-block">
+      <span class="section__eyebrow">Section D</span>
+      <h2 class="section__title">Future Prospects &amp; Emerging Developments</h2>
       <div class="grid-2">
-        <div class="sub-card">
-          <h3>1. Zero Trust Architecture &amp; IT/OT Convergence</h3>
-          <p><strong>(a) How It Changes the Career:</strong> Airports and modern cruise ships increasingly connect operational technology (baggage handling, building/ship sensors, navigation aids) with enterprise IT and cloud systems. Traditional perimeter-only security is no longer sufficient when airlines, contractors, and crew connect from diverse endpoints.</p>
-          <p><strong>(b) New Security Knowledge &amp; Skills Needed:</strong> Micro-segmentation, identity-based access control (IAM/NAC), continuous device verification, and securing industrial/embedded IoT protocols.</p>
+        <div class="pastel-card">
+          <h3>1. Zero Trust &amp; IT/OT Convergence</h3>
+          <p><strong>(a) Impact on Selected Career:</strong> Airports and cruise ships connect more operational equipment, sensors, and third-party services to networked systems, making perimeter-only security insufficient.</p>
+          <p><strong>(b) New Knowledge &amp; Skills Needed:</strong> Micro-segmentation, identity/device verification, NAC/IAM controls, and securing connected/IoT operational endpoints.</p>
         </div>
-        <div class="sub-card">
-          <h3>2. Post-Quantum Cryptography (PQC) &amp; AI-Assisted Defense</h3>
-          <p><strong>(a) How It Changes the Career:</strong> Critical transport and maritime infrastructure must protect long-lived operational telemetry and identity credentials against future quantum decryption ("harvest now, decrypt later"), while AI automation reshapes traffic anomaly detection.</p>
-          <p><strong>(b) New Security Knowledge &amp; Skills Needed:</strong> Understanding quantum-resistant algorithms (such as ML-DSA/ML-KEM), cryptographic agility, and validating AI-driven network monitoring alerts.</p>
+        <div class="pastel-card">
+          <h3>2. Post-Quantum Cryptography &amp; AI Defense</h3>
+          <p><strong>(a) Impact on Selected Career:</strong> Long-lived operational telemetry and authentication need stronger cryptographic protection against future quantum risks, while AI helps filter growing network traffic data.</p>
+          <p><strong>(b) New Knowledge &amp; Skills Needed:</strong> Post-quantum algorithms (such as ML-DSA), cryptographic readiness, and verifying AI-assisted security alerts.</p>
         </div>
       </div>
     </section>
 
-    <!-- Section (e): Transferable Skills and Competency Gaps -->
-    <section id="skills" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section E</span>
-        <h2>My Transferable Skills &amp; Competency Gaps</h2>
-      </div>
+    <!-- SECTION (e): TRANSFERABLE SKILLS AND COMPETENCY GAPS -->
+    <section id="skills" class="portfolio-block">
+      <span class="section__eyebrow">Section E</span>
+      <h2 class="section__title">My Transferable Skills &amp; Competency Gaps</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -177,51 +172,49 @@
           </thead>
           <tbody>
             <tr>
-              <td>Networking &amp; Protocol Fundamentals</td>
+              <td>Networking &amp; Protocols</td>
               <td>Intermediate</td>
-              <td>UniSZA Network Security coursework, Cisco Packet Tracer labs, OMNeT++ MANET routing study</td>
+              <td>Network security coursework, Packet Tracer, OMNeT++ MANET simulation</td>
               <td>Minor</td>
-              <td>Practice enterprise firewall rules, VLAN trunking, and VPN configurations in realistic topologies</td>
+              <td>Practice enterprise VLAN segmentation, firewall policies, and VPN setups</td>
             </tr>
             <tr>
               <td>Security Monitoring &amp; Threat Analysis</td>
               <td>Foundational – Intermediate</td>
-              <td>FYP (Smart Port AIS &amp; SIEM monitoring), TryHackMe &amp; OverTheWire labs, Google Cybersecurity coursework</td>
+              <td>FYP (ML-DSA &amp; SIEM monitoring), TryHackMe, OverTheWire, Coursera study</td>
               <td>Moderate</td>
-              <td>Build deeper hands-on log triage and packet analysis workflows using Wireshark and Wazuh/Splunk</td>
+              <td>Gain deeper hands-on log analysis, packet inspection, and incident triage practice</td>
             </tr>
             <tr>
               <td>Scripting &amp; Automation</td>
               <td>Foundational</td>
-              <td>Python coursework &amp; IoT microcontroller programming (ESP32 / Arduino)</td>
+              <td>Python study and ESP32/Arduino hardware prototyping</td>
               <td>Moderate</td>
-              <td>Write Python/Bash scripts for automated log parsing and network configuration checks</td>
+              <td>Build practical scripts for log checking and network configuration tasks</td>
             </tr>
             <tr>
-              <td>Industry Certifications &amp; Sector Standards</td>
+              <td>Certifications &amp; Sector Standards</td>
               <td>Beginner</td>
-              <td>CompTIA Data+ study track; academic security assessments</td>
+              <td>CompTIA Data+ study track and academic security assessments</td>
               <td>Significant</td>
-              <td>Obtain an entry-level networking/security certification (e.g., CompTIA Security+ or CCNA) and study aviation/maritime security frameworks</td>
+              <td>Earn a recognized networking/security certification and study aviation/maritime security</td>
             </tr>
             <tr>
               <td>Teamwork, Leadership &amp; Communication</td>
               <td>Strong</td>
-              <td>PMFIK UniSZA Majlis Tertinggi / Honorary Treasurer, event &amp; camp coordination, visual/poster design</td>
+              <td>PMFIK leadership/treasurer role, event coordination, visual/poster design</td>
               <td>Minor</td>
-              <td>Translate technical incident/network findings into concise executive and operational reports</td>
+              <td>Communicate technical network findings clearly to non-technical teams</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- Section (f): Personal Career Development Plan -->
-    <section id="plan" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section F</span>
-        <h2>My Personal Career Development Plan</h2>
-      </div>
+    <!-- SECTION (f): PERSONAL CAREER DEVELOPMENT PLAN -->
+    <section id="plan" class="portfolio-block">
+      <span class="section__eyebrow">Section F</span>
+      <h2 class="section__title">My Personal Career Development Plan</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -234,27 +227,27 @@
           </thead>
           <tbody>
             <tr>
-              <td>Strengthen Applied Security &amp; Data Fundamentals</td>
-              <td>Complete CompTIA Data+ and Google Cybersecurity modules alongside structured TryHackMe defensive paths</td>
-              <td>Course completion certificates &amp; TryHackMe room badges</td>
+              <td>Build Core Security &amp; Data Foundations</td>
+              <td>Complete CompTIA Data+, Google Cybersecurity modules, and TryHackMe defensive rooms</td>
+              <td>Certificates and lab completion badges</td>
               <td>1 – 3 Months</td>
             </tr>
             <tr>
-              <td>Build Operational Network &amp; SIEM Portfolio Labs</td>
-              <td>Complete FYP integrating ML-DSA signatures with SIEM monitoring, plus a segmented airport/ship network simulation lab</td>
-              <td>GitHub repository, architecture diagrams, and demo screenshots</td>
+              <td>Create Hands-On Network &amp; SIEM Artifacts</td>
+              <td>Complete FYP and build a segmented network + SIEM lab topology</td>
+              <td>Project documentation, diagrams, and lab screenshots</td>
               <td>3 – 6 Months</td>
             </tr>
             <tr>
-              <td>Earn Core Industry Certification</td>
-              <td>Prepare for and sit an entry-level infrastructure/security certification (CompTIA Security+ or Cisco CCNA)</td>
-              <td>Official digital certification badge / exam score report</td>
+              <td>Earn Industry Certification</td>
+              <td>Prepare for and complete an entry-level networking/security certification (e.g., Security+ or CCNA)</td>
+              <td>Official certification credential</td>
               <td>6 – 12 Months</td>
             </tr>
             <tr>
-              <td>Gain Practical &amp; International Exposure</td>
-              <td>Apply for IT/network security internships or graduate roles at airport operators, aviation tech providers, or cruise/maritime companies</td>
-              <td>Updated CV, LinkedIn profile, and internship/job application records</td>
+              <td>Target Overseas &amp; Operational Roles</td>
+              <td>Prepare CV/LinkedIn and apply to internships/roles in aviation, airports, or cruise/maritime IT</td>
+              <td>Updated CV, LinkedIn profile, and application log</td>
               <td>12 – 18 Months</td>
             </tr>
           </tbody>
@@ -262,59 +255,54 @@
       </div>
     </section>
 
-    <!-- Section (g): Personal Reflection -->
-    <section id="reflection" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section G</span>
-        <h2>Personal Reflection</h2>
-      </div>
-      <div class="reflection-list">
-        <div class="sub-card">
+    <!-- SECTION (g): PERSONAL REFLECTION -->
+    <section id="reflection" class="portfolio-block">
+      <span class="section__eyebrow">Section G</span>
+      <h2 class="section__title">Personal Reflection</h2>
+      <div class="reflection-stack">
+        <div class="pastel-card">
           <h3>1. What did you learn about your selected career?</h3>
-          <p>I learned that working in network security does not confine me to a traditional corporate software desk. Critical operational environments like airports and cruise ships depend heavily on resilient, segmented networks and clear access controls to protect both passenger services and operational safety.</p>
+          <p>I learned that a Network Security Engineer in environments like airports or cruise ships focuses on keeping segmented networks reliable, protected, and operational around the clock rather than sitting in an isolated coding role.</p>
         </div>
-        <div class="sub-card">
+        <div class="pastel-card">
           <h3>2. How has your understanding of network security changed?</h3>
-          <p>Previously, I viewed network security mainly as individual technical labs—configuring a protocol or analyzing an attack in isolation. Exploring real-world sectors showed me that network security is about ensuring continuity, isolating operational systems from public networks, and adapting to emerging risks like post-quantum threats.</p>
+          <p>I now see network security as practical operational protection—isolating critical systems, safeguarding links, and planning for emerging threats like quantum risk—rather than just isolated class exercises.</p>
         </div>
-        <div class="sub-card">
+        <div class="pastel-card">
           <h3>3. Which of your existing skills could help you enter this career?</h3>
-          <p>My foundation in networking simulations (OMNeT++ and Packet Tracer), SIEM and cryptographic concepts from my FYP, and my leadership and communication experience in student organizations (such as PMFIK) give me both technical grounding and the teamwork needed in high-coordination environments.</p>
+          <p>My networking simulation and security lab background, my FYP work on ML-DSA and SIEM monitoring, and my leadership/communication experience in campus activities give me a strong starting base.</p>
         </div>
-        <div class="sub-card">
+        <div class="pastel-card">
           <h3>4. What is your most important competency gap?</h3>
-          <p>My biggest gap is lacking an industry-recognized networking/security certification alongside hands-on enterprise firewall, VLAN, and live SIEM troubleshooting experience outside classroom environments.</p>
+          <p>My main gap is having limited hands-on enterprise firewall/segmentation lab experience and not yet holding a formal networking or cybersecurity industry certification.</p>
         </div>
-        <div class="sub-card">
+        <div class="pastel-card">
           <h3>5. What is the first action you are personally committed to taking?</h3>
-          <p>I am committed to documenting my Final Year Project and building a practical network segmentation and SIEM monitoring lab on GitHub over the next two months while finishing my current certification modules.</p>
+          <p>I will organize my FYP and lab evidence into this portfolio while completing my current certification study modules and preparing my CV/profile.</p>
         </div>
       </div>
     </section>
 
-    <!-- Section (h): Supporting Evidence and References -->
-    <section id="evidence" class="card">
-      <div class="section-header">
-        <span class="sec-tag">Section H</span>
-        <h2>Supporting Evidence &amp; References</h2>
-      </div>
+    <!-- SECTION (h): SUPPORTING EVIDENCE AND REFERENCES -->
+    <section id="evidence" class="portfolio-block">
+      <span class="section__eyebrow">Section H</span>
+      <h2 class="section__title">Supporting Evidence &amp; References</h2>
       <div class="grid-2">
-        <div class="sub-card">
-          <h3>Portfolio Artifacts &amp; Evidence (Add Your Screenshots/Links)</h3>
+        <div class="pastel-card">
+          <h3>Evidence &amp; Profile Links (To Be Expanded)</h3>
           <ul>
-            <li><strong>Final Year Project:</strong> Smart Port Vessel Data Security Using ML-DSA and SIEM-Based Security Monitoring (architecture diagram / repository link).</li>
-            <li><strong>Technical Labs &amp; Simulations:</strong> Screenshots of OMNeT++ MANET routing simulation, Cisco Packet Tracer topologies, and TryHackMe profile progress.</li>
-            <li><strong>Courses &amp; Certifications:</strong> CompTIA Data+ / Google Cybersecurity progress certificates and academic transcript summary.</li>
-            <li><strong>Professional Profile &amp; CV:</strong> Link to updated LinkedIn profile and downloadable PDF resume.</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/muhammad-akmal-hazim-021499277" target="_blank" rel="noopener noreferrer">linkedin.com/in/muhammad-akmal-hazim-021499277</a></li>
+            <li><strong>Profile Photo &amp; Resume/CV:</strong> Will be uploaded and linked once ready.</li>
+            <li><strong>Project &amp; Lab Screenshots:</strong> FYP (Smart Port Vessel Data Security Using ML-DSA and SIEM-Based Security Monitoring), OMNeT++, Packet Tracer, TryHackMe, and course progress will be added here.</li>
           </ul>
         </div>
-        <div class="sub-card">
-          <h3>Career &amp; Industry References</h3>
+        <div class="pastel-card">
+          <h3>Career &amp; Security References</h3>
           <ul>
-            <li>Actual job advertisements for Airport IT / Network Security Engineer and Cruise Ship IT Officer roles (attach screenshots or links).</li>
-            <li>CompTIA. (2026). <em>CompTIA Security+ &amp; Network+ Certification Objectives</em>.</li>
-            <li>Cisco Systems. (2026). <em>CCNA Certification and Training Overview</em>.</li>
-            <li>NIST. (2020 / 2024). <em>SP 800-207: Zero Trust Architecture</em> &amp; <em>FIPS 204: Module-Lattice-Based Digital Signature Standard (ML-DSA)</em>.</li>
+            <li>Airport IT / Network Security Engineer &amp; Cruise Ship IT job postings (screenshots/links to be added).</li>
+            <li>CompTIA certification domains (Network+ / Security+ / Data+).</li>
+            <li>Cisco CCNA routing, switching, and network security concepts.</li>
+            <li>NIST Zero Trust Architecture (SP 800-207) and ML-DSA (FIPS 204) standards.</li>
           </ul>
         </div>
       </div>
@@ -322,8 +310,18 @@
 
   </main>
 
-  <footer class="footer">
-    <p>Muhammad Akmal Hazim Bin Elmi · CSA30203 Special Topics in Computer Network Security · Universiti Sultan Zainal Abidin (UniSZA)</p>
+  <footer>
+    <div class="footer__row">
+      <div class="footer__links">
+        <a href="https://www.linkedin.com/in/muhammad-akmal-hazim-021499277" target="_blank" rel="noopener noreferrer" class="link__hover-effect">LinkedIn</a>
+        <a href="#about-me" class="link__hover-effect">Background</a>
+        <a href="#selected-career" class="link__hover-effect">Network Security Engineer</a>
+        <a href="#evidence" class="link__hover-effect">Evidence</a>
+      </div>
+      <p class="footer__copyright">
+        Muhammad Akmal Hazim Bin Elmi · CSA30203 Special Topics in Computer Network Security · UniSZA
+      </p>
+    </div>
   </footer>
 
 </body>
