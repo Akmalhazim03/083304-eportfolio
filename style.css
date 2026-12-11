@@ -1,1 +1,263 @@
+/* Clean Neo-Brutalist / Structured Academic E-Portfolio Theme */
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --accent: #034694;       /* Deep blue accent */
+  --accent-soft: #e6f0ff;
+  --border: #111827;
+  --shadow: 4px 4px 0px #111827;
+  --radius: 10px;
+}
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+/* Sticky Top Navigation */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--surface);
+  border-bottom: 2px solid var(--border);
+}
+
+.nav-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand span {
+  background: var(--accent);
+  color: #ffffff;
+  padding: 0.15rem 0.5rem;
+  border-radius: 5px;
+  margin-left: 0.25rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.6rem;
+  border: 1.5px solid transparent;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+}
+
+.nav-links a:hover {
+  background: var(--accent-soft);
+  border-color: var(--border);
+}
+
+/* Main Layout */
+.container {
+  max-width: 1120px;
+  margin: 1.75rem auto;
+  padding: 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.75rem;
+  scroll-margin-top: 4.5rem;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #ffffff 0%, var(--accent-soft) 100%);
+}
+
+.badge {
+  display: inline-block;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.hero h1 {
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.85rem;
+}
+
+.lead {
+  max-width: 75ch;
+  color: var(--muted);
+}
+
+/* Section Headers */
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.sec-tag {
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+}
+
+.section-header h2 {
+  font-size: 1.35rem;
+}
+
+/* Grids & Sub-Cards */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.15rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.15rem;
+}
+
+.sub-card {
+  background: #fafafa;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 1.15rem;
+}
+
+.sub-card h3 {
+  font-size: 1.05rem;
+  color: var(--accent);
+  margin-bottom: 0.65rem;
+}
+
+.sub-card p {
+  font-size: 0.93rem;
+  margin-bottom: 0.5rem;
+}
+
+.sub-card ul {
+  padding-left: 1.2rem;
+  font-size: 0.93rem;
+}
+
+.sub-card li {
+  margin-bottom: 0.45rem;
+}
+
+.highlight-box {
+  background: var(--accent-soft);
+  border: 1.5px solid var(--accent);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.highlight-box h3 {
+  color: var(--accent);
+  font-size: 1.08rem;
+}
+
+/* Tables (Sections E & F) */
+.table-wrap {
+  overflow-x: auto;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.8rem 0.9rem;
+  border-bottom: 1px solid #d1d5db;
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--ink);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* Reflection Stack */
+.reflection-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.75rem 1rem 2.5rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
