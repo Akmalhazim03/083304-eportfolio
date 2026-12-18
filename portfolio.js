@@ -13,10 +13,25 @@ const gallery = [
  ['poster','Film artwork','Warkah Pusaka theatrical poster'],
  ['night','After hours','Evening group photo beside a motorcycle'],
  ['stage','On stage','A UniSZA delegation at DICE'],
- ['announcement','University news','UniSZA congratulates Nusa Atma on second place for Warisan Ritma']
+ ['announcement','University news','UniSZA congratulates Nusa Atma on second place for Warisan Ritma'],
+ ["mobility", "International student mobility", "Participants in the summer course at UMTAS in Tasikmalaya"],
+ ["parliament", "Parlimen Mahasiswa UniSZA", "Akmal at the student parliament session on 22–23 May 2026"],
+ ["unpad", "Universitas Padjadjaran", "Akmal at the Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran"],
+ ["delegation", "PMFIK in Tasikmalaya", "Five PMFIK delegates at the international summer course"],
+ ["flags", "Universitas Padjadjaran", "Akmal in front of the university flags at UNPAD"],
+ ["sembang", "Sembang Santai · UniSZA", "Group photograph with YB Dato’ Seri Diraja Dr. Zambry Abd Kadir"],
+ ["zambry", "With Dr. Zambry Abd Kadir", "Selfie with YB Dato’ Seri Diraja Dr. Zambry Abd Kadir at Sembang Santai"],
+ ["wazuh-events", "Wazuh · AIS test events", "Wazuh lists rejected authentication under rule 100102 at level 10 and accepted authentication under rule 100101 at level 3"],
+ ["wazuh-dashboard", "Wazuh · Threat Hunting", "Monitoring overview with alert levels, agent activity and MITRE ATT&CK categories"],
+ ["agm", "PMFIK · Annual general meeting", "Committee members with certificates at the AGM"],
+ ["outreach", "Future Leaders · School outreach", "Students and facilitators gathered at a school"],
+ ["committee", "PMFIK · The committee", "PMFIK members posing together in a classroom"],
+ ["sports", "PMFIK · Sports day", "A group gathering on an indoor sports court"],
+ ["google", "Google · Kuala Lumpur", "PMFIK visitors holding the colourful Google logo"]
 ];
 const image = (n,c='') => '<button class="image '+c+'" data-photo="'+n+'" aria-label="Enlarge '+gallery[n][1]+'"><img loading="lazy" src="images/'+gallery[n][0]+'.webp" alt="'+gallery[n][2]+'"></button>';
 
+const framePhoto = (n, label, cls='') => '<figure class="'+cls+'">'+image(n)+'<figcaption>'+label+'</figcaption></figure>';
 const events = [
  ['Leadership','2025–26','PMFIK · Honorary Treasurer','I monitored income and spending across a session in which I joined more than 20 programmes. My hardest decision was how much we could commit to one event while keeping enough for the next.'],
  ['Leadership','2024–25','PMFIK · Head of Multimedia','I led the media team for Persatuan Mahasiswa Fakulti Informatik dan Komputeran and coordinated design work for faculty events.'],
@@ -82,8 +97,27 @@ document.querySelector('#chapters').innerHTML = `
  <h3>Can I trust a vessel’s message?</h3>
  <p><b>Smart Port Vessel Tracking Security Using ML-DSA-Based AIS Verification and SIEM-Based Security Monitoring</b></p>
  <p>My Python prototype generates Automatic Identification System (AIS) messages. The sender signs the data with ML-DSA-44 and the receiver checks the signature. In a local test, changing the signed data caused verification to fail.</p>
- <p>I tested TCP/IP transport and displayed three simulated vessels in Streamlit. I’m integrating Wazuh, and I plan to benchmark against ECDSA. The animated radar is illustrative. No live maritime data is used.</p>
- <a class="cta" href="career.html#selected">Explore the SOC connection ↗</a></div>
+ <p>I tested TCP/IP transport and displayed three simulated vessels in Streamlit. I also sent test events to Wazuh. Next, I plan to compare signature size and verification time against ECDSA. The animated radar is illustrative. No live maritime data is used.</p>
+ <div class="links"><a class="cta" href="#lab">View lab evidence ↓</a><a href="career.html#selected">SOC investigation ↗</a></div></div>
+</section>
+<section class="lab ink" id="lab">
+ <small>01.03 / Research notebook &nbsp; · &nbsp; 14 December 2026</small>
+ <h3>From a test log to a Wazuh alert</h3>
+ <div class="labgrid">
+  <div>
+   <p>For this logging test, I generated two sample authentication events. Filtering Wazuh by <code>rule.groups: ais_pys</code> returned both records.</p>
+   <dl class="results">
+    <dt>Accepted</dt><dd>Rule 100101 · Level 3</dd>
+    <dt>Rejected</dt><dd>Rule 100102 · Level 10</dd>
+   </dl>
+   <p>The higher level helps me find the rejection first. The test confirms that Wazuh can distinguish the two log entries. It does not measure detection accuracy or vessel throughput.</p>
+  </div>
+  ${framePhoto(21,'01 &nbsp; / &nbsp; AIS-PYS-Windows · Filtered Events view','screen')}
+ </div>
+ <div class="labgrid secondary">
+  ${framePhoto(22,'02 &nbsp; / &nbsp; Wazuh · Threat Hunting overview','screen')}
+  <div><h4>Two views, different questions</h4><p>The dashboard shows broader activity from the monitored agents. I use it to spot patterns, then open the filtered Events view to check individual rules. The dashboard total includes activity outside the AIS test.</p></div>
+ </div>
 </section>
 <section class="sheet pair">
  <article><small>01.04 &nbsp; / &nbsp; Solo diploma project · Grade A</small>
@@ -112,6 +146,41 @@ document.querySelector('#chapters').innerHTML = `
 <section id="archive" class="ink">
  <small>03 &nbsp; / &nbsp; Leadership and events</small><h2>Beyond <i>class.</i></h2>
  <div class="pair"><p class="lead">From balancing a society’s accounts to keeping the sound running at a student parliament.</p><p>I’ve worked in finance, media and administration. On some days I was behind a camera. On others I had to stand in front of the team and explain what we could afford.</p></div>
+ <nav class="journalnav" aria-label="Photo stories"><a href="#sembang">Sembang Santai ↓</a><a href="#indonesia">Indonesia ↓</a><a href="#pmfik">PMFIK ↓</a><a href="#records">Event list ↓</a></nav>
+ <article id="sembang" class="story">
+  <small>03.01 / UniSZA &nbsp; · &nbsp; Sembang Santai</small>
+  <h3>A conversation on campus</h3>
+  <p class="lead">Two moments from Sembang Santai with YB Dato’ Seri Diraja Dr. Zambry Abd Kadir.</p>
+  <div class="frames encounter">
+   ${framePhoto(19,'01 / The group photograph')}
+   ${framePhoto(20,'02 / A selfie with Dr. Zambry')}
+  </div>
+ </article>
+ <article id="indonesia" class="story">
+  <small>03.02 / International mobility &nbsp; · &nbsp; 25 April – 1 May 2026</small>
+  <h3>Seven days in <i>Indonesia.</i></h3>
+  <p class="lead">I represented my faculty through PMFIK at Universitas Padjadjaran and Universitas Muhammadiyah Tasikmalaya.</p>
+  <div class="frames travel">
+   ${framePhoto(18,'01 / The flags at UNPAD')}
+   ${framePhoto(16,'02 / Faculty of Mathematics and Natural Sciences')}
+   ${framePhoto(17,'03 / PMFIK delegates at UMTAS')}
+   ${framePhoto(14,'04 / International Student Mobility Summer Course Series')}
+  </div>
+ </article>
+ <article id="pmfik" class="story">
+  <small>03.03 / Student leadership &nbsp; · &nbsp; 2025–2026</small>
+  <h3>Inside <i>PMFIK.</i></h3>
+  <p class="lead">One committee, a year of events. I served as honorary treasurer and also worked with the MPP multimedia team at university events.</p>
+  <div class="frames campus">
+   ${framePhoto(25,'01 / The PMFIK team')}
+   ${framePhoto(23,'02 / Annual general meeting')}
+   ${framePhoto(27,'03 / Google Industry Visit · Kuala Lumpur')}
+   ${framePhoto(15,'04 / MPP · Parlimen Mahasiswa, 22–23 May')}
+   ${framePhoto(24,'05 / School outreach · Future Leaders')}
+   ${framePhoto(26,'06 / On the indoor court')}
+  </div>
+ </article>
+ <div class="story" id="records"><small>03.04 / Programme index</small><h3>Roles and events</h3></div>
  ${filters('eventfilters',['All','Leadership','Visits','Outreach','Campus'])}
  <div id="events">${events.map(([group,year,name,desc],i)=>'<details data-group="'+group+'" '+(i===0?'open':'')+'><summary><small>'+year+'</small>'+name+'</summary><p>'+desc+'</p></details>').join('')}</div>
  <h3 class="album">Photo journal</h3><p>Open a frame to see the original in colour.</p>
@@ -148,7 +217,8 @@ function show(i){
  const [file,label,alt]=gallery[current];
  modal.querySelector('img').src='images/'+file+'.webp';
  modal.querySelector('img').alt=alt;
- modal.querySelector('span').textContent=(current+1)+' / '+gallery.length+' · '+label;
+ modal.querySelector('img').title=alt;
+ modal.querySelector('span').textContent=String(current+1).padStart(2,'0')+' / '+gallery.length+' · '+label;
  if(!modal.open)modal.showModal();
 }
 document.querySelectorAll('[data-photo]').forEach(b=>b.onclick=()=>show(+b.dataset.photo));
@@ -177,3 +247,26 @@ choose('#skillfilters',key=>{
    return '<div>'+item.slice(0,-2)+'<b>'+value+'/5</b><div style="--score:'+value*20+'%"></div></div>';
  }).join('');
 });
+
+// The KZ title plays on entry. Direct links to sections bypass it.
+const opening=document.querySelector('.opening');
+const replay=document.querySelector('.replay');
+function finishIntro(){
+ opening.classList.remove('run');
+}
+function playIntro(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ finishIntro();
+ void opening.offsetWidth;
+ opening.classList.add('run');
+}
+opening.addEventListener('animationend',e=>{
+ if(e.animationName==='curtain')finishIntro();
+});
+opening.addEventListener('click',finishIntro);
+window.addEventListener('keydown',finishIntro);
+window.addEventListener('wheel',finishIntro,{passive:true});
+window.addEventListener('touchmove',finishIntro,{passive:true});
+window.addEventListener('hashchange',finishIntro);
+replay.onclick=playIntro;
+if(!location.hash||location.hash==='#top')playIntro();

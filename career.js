@@ -19,7 +19,7 @@ const roles=[
  ['Application Security Engineer','Review designs, investigate access-control flaws, agree fixes with developers and verify the results.','Code review, application testing, API authorisation and threat modelling.','Constructive feedback, negotiation and reproducible reporting.','Software or computing background. CSSLP is a later option subject to experience requirements.','Fintech, software services and online retail.','Tester or developer → Application security engineer → Product security lead.',ref(5,6)]
 ];
 const gaps=[
- ['Alert triage','SIEM and Wazuh · 3/5','Initial Wazuh setup and Google detection coursework. I have yet to own a live alert queue.','Moderate · Classify five lab events and defend each decision.'],
+ ['Alert triage','SIEM and Wazuh · 3/5','Filtered accepted and rejected AIS test events in Wazuh and completed Google detection coursework. I have yet to own a live alert queue.','Moderate · Classify five lab events and defend each decision.'],
  ['Incident response','2/5','My AIS prototype rejected altered signed data. I have limited practice deciding what to do next.','Major · Write two escalation notes with impact, evidence and next steps.'],
  ['Traffic analysis','Wireshark · 2/5','My Cisco course and TCP sender/receiver test gave me network context. I still need to interpret a capture.','Major · Trace one normal session and explain a failed connection.'],
  ['Digital forensics','2/5','MM-05 records a precise observation. I have little formal experience preserving evidence.','Major · Retain an original lab log, work on a copy and record collection details.'],
@@ -29,7 +29,7 @@ const gaps=[
 const plans=[
  ['Jan 2027','Preserve the first record','During the next FYP lab, save one normal and one altered-message result. Record time, source and what changed. Keep originals separate.','Two sanitised records and one evidence log.'],
  ['Feb','Understand the connection','Use Wireshark on my local simulation. Compare a working TCP session with a failed connection and identify the last successful step.','Two annotated traces with a short explanation.'],
- ['Mar–Apr','Make a triage decision','Work through a Microsoft Learn SC-200 investigation module. Review five synthetic alerts using exported logs if Wazuh integration is unfinished. Write two escalation notes.','Module record, five decisions with reasons and two incident briefs.'],
+ ['Mar–Apr','Make a triage decision','Work through a Microsoft Learn SC-200 investigation module. Compare five synthetic alerts against the original test logs in my Wazuh lab. Write two escalation notes.','Module record, five decisions with reasons and two incident briefs.'],
  ['May','Check my analysis','Count verification outcomes in Python and compare the result with a manual count. Give a classmate one anonymised case to reconstruct.','A script tested on three inputs, peer feedback and a revised timeline.'],
  ['Jun','Build an application portfolio','Publish two sanitised case studies, update my CV and speak to one SOC practitioner at a careers session. Compare three internship descriptions and apply to suitable openings.','Two reports, one conversation summary and a private application tracker.']
 ];
@@ -52,6 +52,7 @@ const sections=[
  <p>Primark’s SOC vacancy includes ticket management and triage. Microsoft’s analyst pathway connects investigation with querying telemetry across different systems. This combination appeals to me because my degree helps me understand the traffic and my design work helps me present evidence clearly. ${ref(1,2)}</p>
  <h3>Network security in practice</h3>
  <p>I would compare timestamps, source and destination addresses, ports and firewall decisions with endpoint and identity logs. An allowed connection tells me traffic reached a service. A separate application event tells me how the service treated the message. I would record the scope, preserve the evidence and escalate under the organisation’s incident process. ${ref(7,10)}</p>
+ <p><a href="index.html#lab">See my two Wazuh test records ↗</a> · These records show how my lab rules classified a pair of sample events. The three scenarios below are a separate exercise.</p>
  <div class="case"><small>Interactive case · Illustrative data</small><h3>One receiver, three outcomes</h3>
  <p>Select an event to see how my investigation would change.</p>
  <div class="filters" id="scenario"><button aria-pressed="true">Valid</button><button aria-pressed="false">Rejected</button><button aria-pressed="false">Repeated</button></div>
@@ -83,7 +84,10 @@ const sections=[
  <h3>My evidence</h3><ul>
  <li><a href="https://www.coursera.org/account/accomplishments/specialization/EOJB6J5AW9OM">Google Cybersecurity Professional Certificate ↗</a> · Training in detection, response and automation.</li>
  <li><a href="index.html#testing">CloverX test record MM-05</a> · A documented boundary between two access checks.</li>
- <li><a href="index.html#ais">AIS prototype</a> · My account of the signed-message test and remaining work.</li>
+ <li><a href="index.html#lab">Wazuh lab screenshots</a> · Accepted and rejected AIS test events, plus the monitoring dashboard.</li>
+ <li><a href="index.html#ais">AIS prototype</a> · Signature verification and planned performance comparison.</li>
+ <li><a href="index.html#indonesia">International mobility</a> · PMFIK representation at UNPAD and UMTAS.</li>
+ <li><a href="index.html#pmfik">PMFIK and MPP photo journal</a> · Committee work, outreach and industry exposure.</li>
  <li><a href="index.html#archive">Leadership and outreach</a> · Financial records, communication and teamwork.</li>
  <li><a href="index.html#warisan">Warisan Ritma</a> · University announcement and design work.</li>
  <li><a href="index.html#skills">Course record and language credentials</a> · Includes my Cisco Networking Academy course.</li>

@@ -1,5 +1,5 @@
 // Shared navigation, scroll tracking, print support and motion preferences.
-const anchors=[...document.querySelectorAll('nav a[href^="#"]')];
+const anchors=[...document.querySelectorAll('header nav a[href^="#"],#contents a[href^="#"]')];
 const entries=anchors.map(a=>document.getElementById(a.hash.slice(1)));
 function trackSection(){
  let active=-1;
