@@ -1,0 +1,792 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KEMALZIM | Source code</title><style>body{font:16px/1.6 system-ui;margin:4%;color:#eee;background:#121212}nav{display:flex;gap:16px;flex-wrap:wrap}a{color:inherit}textarea{font:14px/1.6 monospace;background:#1d1d1d;color:#f6f6f6;height:66vh;width:100%;border:none;padding:18px;box-sizing:border-box}button{font:inherit;float:right;border:none;padding:5px 14px;cursor:pointer}section{padding-top:1em}h2{font-size:20px}</style><body id="start"><h1>KEMALZIM / Source</h1><p>Save each block under the filename shown. Keep the images, fonts and CV from the ZIP beside these eight files. Open index.html to start.</p><nav><a href="#s0">index.html</a><a href="#s1">career.html</a><a href="#s2">style.css</a><a href="#s3">layout.css</a><a href="#s4">script.js</a><a href="#s5">portfolio.js</a><a href="#s6">career.js</a><a href="#s7">kz.svg</a></nav><section id="s0"><button>Copy code</button><h2>index.html</h2><textarea aria-label="index.html" spellcheck="false" readonly>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;KEMALZIM — Akmal Hazim&lt;/title&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;Akmal Hazim’s portfolio of security research, film editing, graphic design and student leadership at UniSZA.&quot;&gt;
+  &lt;link rel=&quot;icon&quot; href=&quot;kz.svg&quot; type=&quot;image/svg+xml&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+  &lt;script defer src=&quot;portfolio.js&quot;&gt;&lt;/script&gt;
+  &lt;script defer src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body id=&quot;top&quot;&gt;
+  &lt;div class=&quot;opening&quot; aria-hidden=&quot;true&quot;&gt;
+    &lt;div class=&quot;ident&quot;&gt;&lt;svg viewBox=&quot;0 0 68 68&quot; aria-hidden=&quot;true&quot; fill=&quot;currentColor&quot;&gt;&lt;g transform=&quot;translate(1 3)&quot;&gt;&lt;path d=&quot;M3 10H13V28L26 10H38L22 31L38 54H26L13 35V54H3Z&quot;/&gt;&lt;path d=&quot;M42 10H63V19L45 45H63V54H42L35 44L52 19H35Z&quot;/&gt;&lt;/g&gt;&lt;/svg&gt;&lt;strong&gt;KEMALZIM&lt;/strong&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;a class=&quot;skip&quot; href=&quot;#work&quot;&gt;Skip to work&lt;/a&gt;
+  &lt;header&gt;
+    &lt;a class=&quot;logo&quot; aria-label=&quot;KEMALZIM home&quot; href=&quot;#top&quot;&gt;&lt;svg viewBox=&quot;0 0 68 68&quot; aria-hidden=&quot;true&quot; fill=&quot;currentColor&quot;&gt;&lt;g transform=&quot;translate(1 3)&quot;&gt;&lt;path d=&quot;M3 10H13V28L26 10H38L22 31L38 54H26L13 35V54H3Z&quot;/&gt;&lt;path d=&quot;M42 10H63V19L45 45H63V54H42L35 44L52 19H35Z&quot;/&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/a&gt;
+    &lt;nav aria-label=&quot;Portfolio&quot;&gt;
+      &lt;a href=&quot;#work&quot;&gt;Work&lt;/a&gt;
+      &lt;a href=&quot;#about&quot;&gt;About&lt;/a&gt;
+      &lt;a href=&quot;#archive&quot;&gt;Archive&lt;/a&gt;
+      &lt;a href=&quot;#skills&quot;&gt;Skills&lt;/a&gt;
+      &lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;a class=&quot;pill&quot; href=&quot;career.html&quot;&gt;Career portfolio ↗&lt;/a&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;section class=&quot;cover&quot; aria-label=&quot;Introduction&quot;&gt;
+      &lt;div class=&quot;still&quot;&gt;
+        &lt;img id=&quot;photo&quot; src=&quot;images/portrait.webp&quot; alt=&quot;Akmal Hazim in a dark suit and tie&quot;&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;intro&quot;&gt;
+        &lt;small&gt;Portfolio &amp;nbsp; / &amp;nbsp; 2026&lt;/small&gt;
+        &lt;h1&gt;KEMALZIM&lt;/h1&gt;
+        &lt;p class=&quot;name&quot;&gt;Muhammad Akmal Hazim bin Elmi&lt;/p&gt;
+        &lt;p&gt;I study network security at UniSZA, edit short films and design visual identities.&lt;/p&gt;
+        &lt;a class=&quot;cta&quot; href=&quot;#work&quot;&gt;Selected work &amp;nbsp; ↓&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;reel&quot;&gt;
+        &lt;small id=&quot;caption&quot; aria-live=&quot;polite&quot;&gt;01 / 03 &amp;nbsp; Portrait&lt;/small&gt;
+        &lt;button id=&quot;prev&quot; aria-label=&quot;Previous photograph&quot;&gt;←&lt;/button&gt;
+        &lt;button id=&quot;next&quot; aria-label=&quot;Next photograph&quot;&gt;→&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;div id=&quot;chapters&quot;&gt;&lt;/div&gt;
+  &lt;/main&gt;
+  &lt;footer id=&quot;contact&quot;&gt;
+    &lt;small&gt;Contact &amp;nbsp; / &amp;nbsp; Open to internships&lt;/small&gt;
+    &lt;h2&gt;Get in &lt;i&gt;touch.&lt;/i&gt;&lt;/h2&gt;
+    &lt;button class=&quot;replay&quot; type=&quot;button&quot;&gt;Replay intro ↻&lt;/button&gt;
+    &lt;a href=&quot;mailto:akmalhazim9246@gmail.com&quot;&gt;akmalhazim9246@gmail.com ↗&lt;/a&gt;
+    &lt;a href=&quot;https://www.linkedin.com/in/muhammad-akmal-hazim-021499277/&quot;&gt;LinkedIn ↗&lt;/a&gt;
+    &lt;a href=&quot;https://github.com/Akmalhazim03&quot;&gt;GitHub ↗&lt;/a&gt;
+    &lt;a href=&quot;Akmal-Hazim-CV.pdf&quot; download&gt;Download CV ↓&lt;/a&gt;
+    &lt;a href=&quot;#top&quot;&gt;Back to top ↑&lt;/a&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea><a href="#start">All files ↑</a></section><section id="s1"><button>Copy code</button><h2>career.html</h2><textarea aria-label="career.html" spellcheck="false" readonly>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;SOC Analyst — KEMALZIM / CSA30203&lt;/title&gt;
+  &lt;link rel=&quot;icon&quot; href=&quot;kz.svg&quot; type=&quot;image/svg+xml&quot;&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+  &lt;script defer src=&quot;career.js&quot;&gt;&lt;/script&gt;
+  &lt;script defer src=&quot;script.js&quot;&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body id=&quot;top&quot;&gt;
+  &lt;a class=&quot;skip&quot; href=&quot;#background&quot;&gt;Skip to background&lt;/a&gt;
+  &lt;header&gt;
+    &lt;a class=&quot;logo&quot; aria-label=&quot;KEMALZIM home&quot; href=&quot;index.html&quot;&gt;&lt;svg viewBox=&quot;0 0 68 68&quot; aria-hidden=&quot;true&quot; fill=&quot;currentColor&quot;&gt;&lt;g transform=&quot;translate(1 3)&quot;&gt;&lt;path d=&quot;M3 10H13V28L26 10H38L22 31L38 54H26L13 35V54H3Z&quot;/&gt;&lt;path d=&quot;M42 10H63V19L45 45H63V54H42L35 44L52 19H35Z&quot;/&gt;&lt;/g&gt;&lt;/svg&gt;&lt;/a&gt;
+    &lt;a href=&quot;index.html&quot;&gt;← Portfolio&lt;/a&gt;
+    &lt;button class=&quot;pill&quot; onclick=&quot;window.print()&quot;&gt;Print / Save PDF&lt;/button&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;div class=&quot;title&quot;&gt;
+      &lt;small&gt;CSA30203 / Special Topics in Computer Network Security&lt;/small&gt;
+      &lt;h1&gt;SOC Analyst&lt;/h1&gt;
+      &lt;p class=&quot;name&quot;&gt;A career in security operations&lt;/p&gt;
+      &lt;p&gt;Muhammad Akmal Hazim bin Elmi · UniSZA · Semester 5&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;paper&quot;&gt;
+      &lt;nav id=&quot;contents&quot; aria-label=&quot;Career sections&quot;&gt;&lt;/nav&gt;
+      &lt;div id=&quot;essay&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;
+    &lt;a href=&quot;index.html&quot;&gt;← Personal portfolio&lt;/a&gt;
+    &lt;a href=&quot;#top&quot;&gt;Back to top ↑&lt;/a&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</textarea><a href="#start">All files ↑</a></section><section id="s2"><button>Copy code</button><h2>style.css</h2><textarea aria-label="style.css" spellcheck="false" readonly>@import url(&quot;layout.css&quot;);
+
+@layer theme {
+:root{--paper:#f6f5f0;--black:#101010;--rule:#0003;--pad:max(6vw,(100vw - 1360px)/2)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--black);color:white;font:17px/1.65 Text,Arial,sans-serif}
+h1,h2,h3,h4,p,blockquote{margin:0}
+p+p,p+h4,p+.links,p+.cta,p+details{margin-top:1.15em}
+h1,h2,h3,.name,.lead,blockquote{text-wrap:balance}
+h1{font:normal min(15vw,238px)/.9 Display,Impact,sans-serif;letter-spacing:-.035em;margin:.18em 0 .04em -.018em}
+h2{font:bold clamp(46px,7.7vw,128px)/1.12 Text,Arial,sans-serif;letter-spacing:-.075em;margin:22px 0 .65em}
+i,blockquote,.name{font-family:Serif,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.045em}
+h3{font-size:clamp(31px,3.7vw,64px);letter-spacing:-.055em;line-height:1.06;margin:18px 0 24px}
+h4{margin:24px 0 6px;line-height:1.35}
+small,.pill,.filters button,code{font:normal 12px/1.5 &#x27;Courier New&#x27;,monospace;letter-spacing:.08em;text-transform:uppercase}
+small{display:block}
+a,button{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+button{cursor:pointer;background:none;border:none;padding:0;font:inherit}
+a:hover,button:hover{opacity:.72}
+:focus-visible{outline:3px solid #6487ff;outline-offset:4px}
+.skip{position:fixed;left:10px;top:-100px;z-index:20;background:white;color:black;padding:10px}
+.skip:focus{top:5px}
+[hidden]{display:none!important}
+}
+</textarea><a href="#start">All files ↑</a></section><section id="s3"><button>Copy code</button><h2>layout.css</h2><textarea aria-label="layout.css" spellcheck="false" readonly>/* KEMALZIM — editorial portfolio */
+@font-face{font-family:Display;src:url(fonts/BebasNeue_400Regular.ttf);font-display:swap}
+@font-face{font-family:Text;src:url(fonts/DMSans_400Regular.ttf);font-display:swap}
+@font-face{font-family:Text;src:url(fonts/DMSans_700Bold.ttf);font-weight:bold;font-display:swap}
+@font-face{font-family:Serif;src:url(fonts/PlayfairDisplay_400Regular_Italic.ttf);font-style:italic;font-display:swap}
+header,header nav,.reel,.links,.filters,dialog div{display:flex;align-items:center;gap:24px}
+header{position:sticky;top:0;z-index:5;padding:0 var(--pad);height:76px;background:#101010f7;border-bottom:1px solid #ffffff29;font-size:14px;justify-content:space-between}
+header a,.cta,.careerlink,#contents a{text-decoration:none}
+header nav{gap:clamp(18px,3vw,55px)}
+header nav a[aria-current]{text-decoration:underline}
+.logo{font:bold 32px/1 Arial,sans-serif;letter-spacing:-.11em}
+.logo span{font:22px Georgia;vertical-align:top;margin-left:5px}
+.pill,.cta,.filters button{border-radius:40px;border:1px solid;padding:11px 19px}
+.cta{display:inline-block;font-size:15px;font-weight:bold;padding:13px 23px}
+header .pill:hover,.ink .cta,.intro .cta,.ink .filters [aria-pressed=true]{background:var(--paper);color:var(--black);opacity:1}
+.cta,.filters [aria-pressed=true]{background:var(--black);color:white}
+.cta:hover,.intro .cta:hover{transform:translateY(-3px);opacity:.88}
+.cta{transition:.25s}
+.cover{min-height:max(650px,calc(100svh - 76px));position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;padding:65px var(--pad) 96px;background:#101010}
+.still,.still:after{position:absolute;inset:0}
+.still{left:43%;z-index:-1;overflow:hidden}
+.still img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:grayscale(1) contrast(1.1);animation:focusIn 1.35s ease-out}
+.still:after{content:&#x27;&#x27;;background:linear-gradient(90deg,#101010 0%,#101010ed 4%,#1010108c 25%,transparent 47%),linear-gradient(0deg,#101010 0%,transparent 33%)}
+.intro{animation:rise .8s ease-out}
+.intro .name,.title .name{font-size:clamp(24px,2.5vw,42px);line-height:1.26}
+.intro .name+p{max-width:min(430px,41vw);color:#ccc;margin:24px 0 30px}
+.reel{position:absolute;right:var(--pad);bottom:36px;gap:9px}
+.reel small{margin-right:14px;white-space:pre}
+.reel button,dialog button{width:45px;height:45px;border-radius:50%;border:1px solid #fff8;color:white;font:22px Arial}
+.sheet,.ink,footer,.careerlink,.title{padding:clamp(72px,8vw,145px) var(--pad)}
+.sheet,.paper{background:var(--paper);color:var(--black)}
+.ink,.careerlink{--rule:#fff4}
+.spread,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,7vw,140px)}
+.spread{align-items:center}
+.spread+.spread{margin-top:90px;padding-top:80px;border-top:1px solid var(--rule)}
+.reverse&gt;.image{order:2}
+.lead{font-size:clamp(22px,2vw,34px);line-height:1.38;letter-spacing:-.04em}
+.links,.filters{flex-wrap:wrap}
+.links button{text-decoration:underline}
+.image{display:block;width:100%;overflow:hidden;position:relative;background:#242424;cursor:zoom-in}
+.image img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(100%);transition:transform .65s,filter .55s}
+.image:hover{opacity:1}
+.image:hover img,.image:focus img{filter:none;transform:scale(1.035)}
+.image:after{content:&#x27;↗&#x27;;position:absolute;bottom:10px;right:10px;background:#111c;color:white;border-radius:50%;width:34px;height:34px;line-height:34px}
+.tall{aspect-ratio:4/5}
+.duo{position:relative;padding:0 12% 8% 0}
+.duo .image:first-child{aspect-ratio:4/5}
+.duo .image:last-child{aspect-ratio:2/3;width:36%;border:6px solid var(--paper);position:absolute;bottom:0;right:0}
+blockquote{font-size:clamp(36px,5vw,86px);line-height:1.25;text-align:center;margin:1.7em auto;max-width:1100px}
+.radar{position:relative;width:96%;aspect-ratio:1;overflow:hidden;border-radius:50%;background:repeating-radial-gradient(closest-side,transparent 0 calc(20% - 1px),#fff5 calc(20% - 1px) 20%),linear-gradient(90deg,transparent 49.9%,#fff4 50%,transparent 50.1%),linear-gradient(transparent 49.9%,#fff4 50%,transparent 50.1%);border:1px solid #fff5}
+.radar:before{content:&#x27;&#x27;;position:absolute;inset:0;background:conic-gradient(transparent 270deg,#fff3 359deg,#fff 360deg);animation:scan 4s linear 1}
+.radar span{position:absolute;font:12px monospace;left:27%;top:28%}
+.radar span+span{left:62%;top:40%}
+.radar span:last-child{left:40%;top:73%}
+.radar span:before{content:&#x27;◆ &#x27;;text-shadow:0 0 9px #fff}
+.filters{gap:8px;margin:36px 0 20px}
+.filters button{padding:9px 16px}
+details{border-top:1px solid var(--rule);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{display:flex;align-items:baseline;gap:15px;font-weight:bold;list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:after{content:&#x27;+&#x27;;margin-left:auto}
+details[open] summary:after{content:&#x27;−&#x27;}
+summary small{width:110px;flex-shrink:0}
+details p,details summary{max-width:100%}
+details p{margin:14px 0 0 125px;max-width:670px;color:#d1d1d1}
+.album{margin-top:1.9em}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.gallery button{aspect-ratio:1.1}
+dialog{background:#101010;color:white;border:0;padding:0;max-width:100%;max-height:100svh}
+dialog::backdrop{background:#000e}
+dialog img{display:block;max-width:95vw;max-height:80svh;margin:auto}
+dialog div{justify-content:space-between;padding:12px;gap:8px;font-size:14px}
+dialog button{background:#101010b5;flex-shrink:0}
+#close{position:absolute;top:10px;right:10px}
+body:has(dialog[open]){overflow:hidden}
+.ratings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 60px;padding-top:10px}
+.ratings b{float:right;font-size:14px}
+.ratings div div{height:4px;background:linear-gradient(90deg,#101010 var(--score),#0002 var(--score));margin-top:8px}
+li{margin:1em 0;overflow-wrap:anywhere}
+code{display:block;overflow-wrap:anywhere;opacity:.8;text-transform:none}
+.careerlink{display:block;border-bottom:1px solid #fff4;background:#1c1c1c}
+.careerlink h2,footer h2{margin-bottom:.3em}
+footer a{display:inline-block;margin:12px 28px 0 0;overflow-wrap:anywhere}
+.title{padding-block:6vw}
+.title h1{font-size:clamp(72px,13vw,210px)}
+.paper{padding:0 var(--pad);display:grid;grid-template-columns:225px minmax(0,900px);gap:7%;justify-content:center;align-items:start}
+#contents{position:sticky;top:110px;padding:36px 0;display:grid;gap:14px;font-size:15px}
+#contents a[aria-current]{font-weight:bold;text-decoration:underline}
+#essay{min-width:0}
+#essay section{padding:75px 0;border-bottom:1px solid var(--rule);display:flow-root}
+#essay h2{font-size:clamp(40px,5vw,78px)}
+#essay h3{font-size:clamp(25px,2.2vw,38px);margin-top:1.4em}
+#essay article{border-top:1px solid var(--rule);margin:26px 0;padding:24px 0 0}
+#essay article h3,#essay .case h3{margin-top:10px}
+.headshot{float:right;width:27%;filter:grayscale(1);margin:0 0 18px 25px}
+dl{display:grid;grid-template-columns:28% 1fr;gap:12px}
+dd{margin:0}
+dt,.ref{font-weight:bold}
+.ref{font-size:.82em}
+.case{margin:34px 0;padding:clamp(20px,3vw,42px);background:#161616;color:var(--paper)}
+.case [aria-pressed=true]{background:white;color:black}
+#finding{border-top:1px solid #fff4}
+table{border-collapse:collapse;width:100%;text-align:left;margin:30px 0;font-size:15px}
+td,th{padding:15px 14px 15px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
+li:target{background:#e1e0da}
+@keyframes focusIn{from{transform:scale(1.05);opacity:.45}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@keyframes scan{to{transform:rotate(360deg)}}
+@media(max-width:1050px){
+ .paper{display:block}
+ #contents{position:static;grid-template-columns:1fr 1fr;padding-bottom:0}
+ .spread,.pair{gap:32px}
+}
+@media(max-width:760px){
+ body{font-size:16px}
+ header{height:auto;min-height:64px;gap:10px;flex-wrap:wrap;padding-block:10px}
+ header nav{order:3;width:100%;justify-content:space-between;gap:6px;font-size:13px}
+ .pill{font-size:10px;padding:9px 13px}
+ html{scroll-padding-top:108px}
+ .cover{min-height:max(740px,calc(100svh - 94px));align-items:flex-end;padding:0 var(--pad) 90px}
+ .still{inset:0 0 31% 0}
+ .still img{object-position:center 27%}
+ .still:after{background:linear-gradient(0deg,#101010 0%,#101010cc 17%,transparent 51%)}
+ .intro .name+p{max-width:95%;margin:16px 0}
+ h1{font-size:23vw}
+ .intro .name{font-size:clamp(18px,5vw,27px)}
+ .reel{bottom:20px}
+ .spread,.pair,.ratings{grid-template-columns:minmax(0,1fr)}
+ .reverse&gt;.image{order:0}
+ .gallery{grid-template-columns:1fr 1fr}
+ .spread+.spread{padding-top:48px;margin-top:48px}
+ .radar{width:72%;margin:auto}
+ summary{gap:10px}
+ summary small{width:72px;font-size:10px}
+ details p{margin-left:0}
+ .title{padding-block:55px}
+ #contents{font-size:13px}
+ #essay section{padding:48px 0}
+ .headshot{width:32%}
+ dl{display:block}
+ dd{margin:0 0 12px}
+ table,tbody,tr,td,th{display:block}
+ tr{border-top:1px solid var(--rule);padding:16px 0}
+ td,th{border:0;padding:6px 0}
+ td:before{content:attr(data-label)&#x27; · &#x27;;font-weight:bold}
+ th{font-size:20px}
+ thead{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,:before,:after{animation:none!important;transition:none!important}
+}
+@media print{
+ @page{size:A4;margin:16mm}
+ body{font-size:10.5pt}
+ *{background:white!important;color:black!important;animation:none!important}
+ header,footer,.skip,#contents,.reel,.filters,dialog,.radar{display:none!important}
+ .paper,.spread,.pair{display:block}
+ .cover,.sheet,.ink,.title,.careerlink,#essay section{padding:16px 0;min-height:0}
+ .still{display:none}
+ h1,.title h1{font-size:52pt}
+ h2,#essay h2{font-size:26pt}
+ h3,#essay h3{font-size:17pt}
+ .lead,.title .name{font-size:14pt}
+ .image{max-width:160px}
+ h2,h3,h4,small{break-after:avoid}
+ article,tr,li,.case{break-inside:avoid}
+ table{font-size:9pt}
+ #essay a[href^=&quot;https&quot;]:after{content:&quot; (&quot; attr(href) &quot;)&quot;;font:8pt monospace;overflow-wrap:anywhere}
+}
+@media(max-width:390px){
+ .intro .name{font-size:18px}
+ header .pill{letter-spacing:.02em;padding:8px}
+ .filters button{padding:8px 10px}
+ .case .filters{gap:6px}
+ .reel small{letter-spacing:.035em;font-size:11px}
+}
+@media print{
+ #essay .case .filters{display:none}
+ #essay td,#essay th{padding:8px}
+}
+
+/* Opening title and photo essays */
+header .logo{display:block;width:45px;height:45px;line-height:1}
+.logo svg,.ident svg{display:block;width:100%;height:100%}
+.opening{display:none}
+.replay{margin:12px 26px 0 0;text-decoration:underline;text-underline-offset:5px}
+@media screen and (prefers-reduced-motion:no-preference){
+ .opening.run{display:grid;position:fixed;inset:0;z-index:30;place-items:center;color:#fff;background:#0b0b0b;cursor:pointer;animation:curtain 1.85s both}
+ .ident{display:grid;justify-items:center}
+ .ident svg{width:clamp(105px,12vw,184px);height:auto;overflow:visible}
+ .ident path:first-child{animation:kIn .65s cubic-bezier(.2,.8,.2,1) both}
+ .ident path+path{animation:zIn .65s .1s cubic-bezier(.2,.8,.2,1) both}
+ .ident strong{font:normal 13px/2 Text,Arial,sans-serif;letter-spacing:.48em;padding-left:.48em;animation:typeIn .6s .38s both}
+ .opening.run:after{content:&#x27;&#x27;;position:absolute;bottom:0;left:0;width:100%;height:2px;background:white;transform-origin:left;animation:ruleIn 1.36s ease both}
+
+}
+@keyframes kIn{from{transform:translateX(-16px);opacity:0}}
+@keyframes zIn{from{transform:translateX(16px);opacity:0}}
+@keyframes typeIn{from{transform:translateY(8px);letter-spacing:.25em;opacity:0}}
+@keyframes ruleIn{from{transform:scaleX(0)}}
+@keyframes curtain{0%,72%{clip-path:inset(0)}100%{clip-path:inset(0 0 100%);visibility:hidden;pointer-events:none}}
+.journalnav{display:flex;gap:14px 28px;flex-wrap:wrap;margin-top:34px;font-size:15px}
+.story,.lab{margin-top:clamp(42px,6vw,96px);padding-top:clamp(36px,5vw,72px);border-top:1px solid var(--rule)}
+.story .lead{max-width:780px}
+.frames{display:grid;gap:28px 18px;margin-top:38px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.frames figure,.lab figure{margin:0;min-width:0}
+.frames .image{aspect-ratio:4/3}
+.frames img{object-position:center}
+.encounter figure:first-child .image{aspect-ratio:1280/854}
+.encounter figure:last-child .image{aspect-ratio:1280/960}
+.encounter{grid-template-columns:1.124fr 1fr}
+.encounter .image img,.encounter .image:hover img{transition:none;transform:none}
+figcaption{margin-top:11px;color:#bbb;font:12px/1.55 &#x27;Courier New&#x27;,monospace;letter-spacing:.04em}
+.travel{grid-template-columns:minmax(0, .5625fr) minmax(0,1fr);gap:24px 18px}
+.travel figure:nth-child(-n+2) .image{aspect-ratio:3/4}
+.travel figure:nth-child(2){grid-column:1;grid-row:2}
+.travel figure:nth-child(3){grid-column:2;grid-row:1}
+.campus{grid-template-columns:repeat(3,minmax(0,1fr))}
+.campus .image{aspect-ratio:4/3}
+.campus figure:nth-child(2) .image{aspect-ratio:4/3}
+.campus figure:nth-child(2) img{object-fit:contain;background:#171717}
+.campus figure:nth-child(4) img{object-position:center 42%}
+.lab{margin-top:0;padding-bottom:clamp(60px,7vw,112px)}
+.labgrid{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.25fr);align-items:center;gap:5vw;margin-top:40px}
+.labgrid.secondary{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr)}
+.labgrid h4{font-size:25px;margin-top:0}
+.labgrid code{display:inline;text-transform:none;opacity:1;letter-spacing:0;font-size:.9em}
+.results{grid-template-columns:1fr auto;gap:10px;padding:16px 0;border-block:1px solid #fff4;font-size:15px}
+.results dd{font-family:monospace}
+.screen .image{aspect-ratio:1006/621;background:white}
+.screen img,.screen .image:hover img,.screen .image:focus img{object-fit:contain;filter:none;transform:none}
+.screen .image:after{bottom:auto;top:8px}
+.secondary .screen .image{aspect-ratio:1917/957}
+@media(max-width:850px){
+ .campus,.travel{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .travel figure:nth-child(n){grid-area:auto}
+ .labgrid,.labgrid.secondary{grid-template-columns:minmax(0,1fr)}
+ .labgrid.secondary .screen{order:2}
+}
+@media(max-width:560px){
+ .campus,.encounter{grid-template-columns:minmax(0,1fr)}
+ .campus figure:nth-child(4) .image{aspect-ratio:3/4}
+ .campus figure:nth-child(2) .image{aspect-ratio:1080/607}
+ .travel figure:nth-child(3),.travel figure:last-child{grid-column:1/-1}
+ .frames{gap:18px 10px}
+ .journalnav{font-size:14px}
+ .results{font-size:13px}
+ header .logo{width:38px;height:38px}
+ .replay{display:block}
+}
+@media print,(prefers-reduced-motion:reduce){.opening,.replay{display:none!important}}
+</textarea><a href="#start">All files ↑</a></section><section id="s4"><button>Copy code</button><h2>script.js</h2><textarea aria-label="script.js" spellcheck="false" readonly>// Shared navigation, scroll tracking, print support and motion preferences.
+const anchors=[...document.querySelectorAll(&#x27;header nav a[href^=&quot;#&quot;],#contents a[href^=&quot;#&quot;]&#x27;)];
+const entries=anchors.map(a=&gt;document.getElementById(a.hash.slice(1)));
+function trackSection(){
+ let active=-1;
+ entries.forEach((s,i)=&gt;{if(s&amp;&amp;s.getBoundingClientRect().top&lt;=190)active=i});
+ if(innerHeight+scrollY&gt;=document.documentElement.scrollHeight-5) active=entries.length-1;
+ anchors.forEach((a,i)=&gt;{
+   if(i===active)a.setAttribute(&#x27;aria-current&#x27;,&#x27;location&#x27;);
+   else a.removeAttribute(&#x27;aria-current&#x27;);
+ });
+}
+addEventListener(&#x27;scroll&#x27;,trackSection,{passive:true});
+addEventListener(&#x27;resize&#x27;,trackSection);
+trackSection();
+if(&#x27;IntersectionObserver&#x27; in window&amp;&amp;!matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches){
+ const observer=new IntersectionObserver(items=&gt;items.forEach(item=&gt;{
+   if(item.isIntersecting){
+     item.target.animate([{opacity:0,transform:&#x27;translateY(22px)&#x27;},{opacity:1,transform:&#x27;none&#x27;}],{duration:650,easing:&#x27;ease-out&#x27;});
+     observer.unobserve(item.target);
+   }
+ }));
+ document.querySelectorAll(&#x27;.spread,h2,blockquote&#x27;).forEach(el=&gt;observer.observe(el));
+}
+if(location.hash){
+ const target=document.getElementById(location.hash.slice(1));
+ if(target)requestAnimationFrame(()=&gt;target.scrollIntoView({behavior:&#x27;instant&#x27;}));
+}
+let closed=[];
+addEventListener(&#x27;beforeprint&#x27;,()=&gt;{
+ closed=[...document.querySelectorAll(&#x27;details:not([open])&#x27;)];
+ closed.forEach(d=&gt;d.open=true);
+});
+addEventListener(&#x27;afterprint&#x27;,()=&gt;closed.forEach(d=&gt;d.open=false));
+</textarea><a href="#start">All files ↑</a></section><section id="s5"><button>Copy code</button><h2>portfolio.js</h2><textarea aria-label="portfolio.js" spellcheck="false" readonly>// The home page is assembled from editable chapters and lists.
+const gallery = [
+ [&#x27;portrait&#x27;,&#x27;Portrait&#x27;,&#x27;Formal portrait in a suit and tie&#x27;],
+ [&#x27;filmteam&#x27;,&#x27;Warkah Pusaka&#x27;,&#x27;The team at the short film exhibition booth&#x27;],
+ [&#x27;senivasi&#x27;,&#x27;SENIVASI&#x27;,&#x27;Akmal holding the Creative Tourism runner-up award&#x27;],
+ [&#x27;childhood&#x27;,&#x27;Growing up&#x27;,&#x27;A childhood photograph with a school bag&#x27;],
+ [&#x27;deer&#x27;,&#x27;An unexpected co-star&#x27;,&#x27;A selfie with two deer&#x27;],
+ [&#x27;diploma&#x27;,&#x27;Graduation&#x27;,&#x27;Diploma graduation at UniSZA&#x27;],
+ [&#x27;crest&#x27;,&#x27;Industry&#x27;,&#x27;At a CREST industry event&#x27;],
+ [&#x27;hackathon&#x27;,&#x27;Joki Dek&#x27;,&#x27;Team photo at the 2024 weekend hackathon&#x27;],
+ [&#x27;mdec&#x27;,&#x27;Freelancing&#x27;,&#x27;Group at the MOHE–MDEC Global Outsourcing Talent programme&#x27;],
+ [&#x27;bootcamp&#x27;,&#x27;Boot camp&#x27;,&#x27;A group holding certificates at a boot camp&#x27;],
+ [&#x27;poster&#x27;,&#x27;Film artwork&#x27;,&#x27;Warkah Pusaka theatrical poster&#x27;],
+ [&#x27;night&#x27;,&#x27;After hours&#x27;,&#x27;Evening group photo beside a motorcycle&#x27;],
+ [&#x27;stage&#x27;,&#x27;On stage&#x27;,&#x27;A UniSZA delegation at DICE&#x27;],
+ [&#x27;announcement&#x27;,&#x27;University news&#x27;,&#x27;UniSZA congratulates Nusa Atma on second place for Warisan Ritma&#x27;],
+ [&quot;mobility&quot;, &quot;International student mobility&quot;, &quot;Participants in the summer course at UMTAS in Tasikmalaya&quot;],
+ [&quot;parliament&quot;, &quot;Parlimen Mahasiswa UniSZA&quot;, &quot;Akmal at the student parliament session on 22–23 May 2026&quot;],
+ [&quot;unpad&quot;, &quot;Universitas Padjadjaran&quot;, &quot;Akmal at the Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran&quot;],
+ [&quot;delegation&quot;, &quot;PMFIK in Tasikmalaya&quot;, &quot;Five PMFIK delegates at the international summer course&quot;],
+ [&quot;flags&quot;, &quot;Universitas Padjadjaran&quot;, &quot;Akmal in front of the university flags at UNPAD&quot;],
+ [&quot;sembang&quot;, &quot;Sembang Santai · UniSZA&quot;, &quot;Group photograph with YB Dato’ Seri Diraja Dr. Zambry Abd Kadir&quot;],
+ [&quot;zambry&quot;, &quot;With Dr. Zambry Abd Kadir&quot;, &quot;Selfie with YB Dato’ Seri Diraja Dr. Zambry Abd Kadir at Sembang Santai&quot;],
+ [&quot;wazuh-events&quot;, &quot;Wazuh · AIS test events&quot;, &quot;Wazuh lists rejected authentication under rule 100102 at level 10 and accepted authentication under rule 100101 at level 3&quot;],
+ [&quot;wazuh-dashboard&quot;, &quot;Wazuh · Threat Hunting&quot;, &quot;Monitoring overview with alert levels, agent activity and MITRE ATT&amp;CK categories&quot;],
+ [&quot;agm&quot;, &quot;PMFIK · Annual general meeting&quot;, &quot;Committee members with certificates at the AGM&quot;],
+ [&quot;outreach&quot;, &quot;Future Leaders · School outreach&quot;, &quot;Students and facilitators gathered at a school&quot;],
+ [&quot;committee&quot;, &quot;PMFIK · The committee&quot;, &quot;PMFIK members posing together in a classroom&quot;],
+ [&quot;sports&quot;, &quot;PMFIK · Sports day&quot;, &quot;A group gathering on an indoor sports court&quot;],
+ [&quot;google&quot;, &quot;Google · Kuala Lumpur&quot;, &quot;PMFIK visitors holding the colourful Google logo&quot;]
+];
+const image = (n,c=&#x27;&#x27;) =&gt; &#x27;&lt;button class=&quot;image &#x27;+c+&#x27;&quot; data-photo=&quot;&#x27;+n+&#x27;&quot; aria-label=&quot;Enlarge &#x27;+gallery[n][1]+&#x27;&quot;&gt;&lt;img loading=&quot;lazy&quot; src=&quot;images/&#x27;+gallery[n][0]+&#x27;.webp&quot; alt=&quot;&#x27;+gallery[n][2]+&#x27;&quot;&gt;&lt;/button&gt;&#x27;;
+
+const framePhoto = (n, label, cls=&#x27;&#x27;) =&gt; &#x27;&lt;figure class=&quot;&#x27;+cls+&#x27;&quot;&gt;&#x27;+image(n)+&#x27;&lt;figcaption&gt;&#x27;+label+&#x27;&lt;/figcaption&gt;&lt;/figure&gt;&#x27;;
+const events = [
+ [&#x27;Leadership&#x27;,&#x27;2025–26&#x27;,&#x27;PMFIK · Honorary Treasurer&#x27;,&#x27;I monitored income and spending across a session in which I joined more than 20 programmes. My hardest decision was how much we could commit to one event while keeping enough for the next.&#x27;],
+ [&#x27;Leadership&#x27;,&#x27;2024–25&#x27;,&#x27;PMFIK · Head of Multimedia&#x27;,&#x27;I led the media team for Persatuan Mahasiswa Fakulti Informatik dan Komputeran and coordinated design work for faculty events.&#x27;],
+ [&#x27;Leadership&#x27;,&#x27;2025–26&#x27;,&#x27;MPP · Multimedia Secretariat&#x27;,&#x27;My work on Parlimen Mahasiswa UniSZA, Moh Ngail, STAR and LEAD-SZA included cameras, event coverage and public address systems.&#x27;],
+ [&#x27;Leadership&#x27;,&#x27;2023&#x27;,&#x27;Esports UniSZA · Working Secretary&#x27;,&#x27;I supported committee administration, meeting records and communication.&#x27;],
+ [&#x27;Outreach&#x27;,&#x27;2025–26&#x27;,&#x27;IT4U 15.0 · Assistant Director&#x27;,&#x27;At UniSZA we introduced AI and robotics to 200+ participants from 10+ schools in Besut. The programme received recognition from PPD Besut.&#x27;],
+ [&#x27;Outreach&#x27;,&#x27;2025–26&#x27;,&#x27;Jejak Kasih · Facilitator&#x27;,&#x27;I joined PMFIK’s visit to an orphanage in Kuala Terengganu as a facilitator.&#x27;],
+ [&#x27;Outreach&#x27;,&#x27;Media&#x27;,&#x27;Kembara Digital Perhentian&#x27;,&#x27;I covered a visit to a school on Pulau Perhentian where our team taught robotics and AI through hands-on activities.&#x27;],
+ [&#x27;Outreach&#x27;,&#x27;2024&#x27;,&#x27;SDG Young Educator Challenge&#x27;,&#x27;I edited educational videos about the Sustainable Development Goals, including sustainable cities and communities.&#x27;],
+ [&#x27;Outreach&#x27;,&#x27;Pitcher&#x27;,&#x27;Langur Project Penang&#x27;,&#x27;I learned about langur conservation and presented the project to an audience.&#x27;],
+ [&#x27;Visits&#x27;,&#x27;2026&#x27;,&#x27;International Summer Course · Indonesia&#x27;,&#x27;From 25 April to 1 May I represented the faculty through PMFIK at UNPAD in Bandung and UMTAS in Tasikmalaya.&#x27;],
+ [&#x27;Visits&#x27;,&#x27;PMFIK&#x27;,&#x27;Google Industry Visit · Kuala Lumpur&#x27;,&#x27;Visiting Google and learning about AI gave me a sense of the scale of a global technology company.&#x27;],
+ [&#x27;Campus&#x27;,&#x27;Treasurer&#x27;,&#x27;Finance for student programmes&#x27;,&#x27;Unity Sport, SmartThink Olympiad, Capture The Flag, Jualan Ambang Tahun Baru, Pek Makanan Prihatin, Grab N Go Breakie and Alumni Inspire Talk.&#x27;],
+ [&#x27;Campus&#x27;,&#x27;Media&#x27;,&#x27;Sport and culture&#x27;,&#x27;I supported media work for SUFIK and Raya Sarong.&#x27;],
+ [&#x27;Campus&#x27;,&#x27;2024&#x27;,&#x27;SCUTTLE Hackathon · Top 5&#x27;,&#x27;I represented UniSZA as a designer and our team reached the national top five.&#x27;]
+];
+
+const skills = {
+ &#x27;Security&#x27;:&#x27;Wireshark 2|Kali Linux 4|Linux 3|Wazuh 3|SIEM 3|Cryptography 3|Network security 2|Vulnerability assessment 3|Software testing 2|Incident response 2|Log analysis 3|Digital forensics 2&#x27;,
+ &#x27;Networking&#x27;:&#x27;Cisco Packet Tracer 4|TCP/IP 3|Routing and switching 3|VLAN 4|Firewalls 3|Network troubleshooting 3&#x27;,
+ &#x27;Code&#x27;:&#x27;Python 2|Java 3|C++ 1|HTML 2|CSS 2|JavaScript 1|PHP 2|SQL 2&#x27;,
+ &#x27;Tools&#x27;:&#x27;GitHub 4|VS Code 4|VirtualBox 3|Streamlit 3|Arduino 4|Wokwi 4&#x27;,
+ &#x27;Creative&#x27;:&#x27;Photoshop 4|Illustrator 4|Premiere Pro 3|After Effects 3|Animate 3|Lightroom 3|Maya 3|Canva 5|CapCut 5|Blender 3|Figma 3&#x27;,
+ &#x27;Professional&#x27;:&#x27;Leadership 3|Teamwork 5|Communication 3|Problem solving 4|Financial management 4|Project management 5|Critical thinking 5|Time management 4|Adaptability 5|Creativity 5&#x27;,
+ &#x27;Languages&#x27;:&#x27;Bahasa Melayu 5|English 4|Japanese 3&#x27;
+};
+const credentials = {
+ &#x27;Google · Cybersecurity, 2026&#x27;:[
+ &#x27;Foundations of Cybersecurity|OURUMVO47PDK&#x27;,&#x27;Play It Safe: Manage Security Risks|P0E4K7ITE92B&#x27;,&#x27;Connect and Protect: Networks and Network Security|S18LEWYDZ9Y7&#x27;,&#x27;Tools of the Trade: Linux and SQL|TLZ13R68KLXN&#x27;,&#x27;Assets, Threats, and Vulnerabilities|X2GLIPFEDIW6&#x27;,&#x27;Sound the Alarm: Detection and Response|ZWMFYE1T5NSM&#x27;,&#x27;Automate Cybersecurity Tasks with Python|D4A8FUYSWX6G&#x27;,&#x27;Put It to Work: Prepare for Cybersecurity Jobs|NH55TVWXGNRE&#x27;],
+ &#x27;Google · AI and prompting, 2026&#x27;:[
+ &#x27;Google Prompting Essentials Specialization|AF64D52QA02X&#x27;,&#x27;Start Writing Prompts like a Pro|PLMIOLUKVK9Y&#x27;,&#x27;Design Prompts for Everyday Work Tasks|0Q00Q468ZA5G&#x27;,&#x27;Speed Up Data Analysis and Presentation Building|MUPEUNVSJ8EJ&#x27;,&#x27;Use AI as a Creative or Expert Partner|YL0PAXEZVJ4S&#x27;,&#x27;Use AI Responsibly|IV5IXRKEGK3Y&#x27;,&#x27;Introduction to AI|R69M8FIN6ZT1&#x27;,&#x27;Accelerate Your Job Search with AI|GANEKRTIJX1D&#x27;],
+ &#x27;Networking, testing and security&#x27;:[
+ &#x27;Cisco Networking Academy · CCNA: Switching, Routing, and Wireless Essentials (course completion, Sep 2026)|2642b82a-b9b2-42cb-bdcd-5d15f7248fcf&#x27;,&#x27;Malaysia Testing Cup · Participation, Malaysia Software Testing Board (Nov 2026)|136591862&#x27;,&#x27;The Open University · Network Security&#x27;,&#x27;The Open University · Information Security&#x27;,&#x27;The Open University · Gamified Intelligent Cyber Aptitude and Skills Training (GICAST)&#x27;],
+ &#x27;Languages and digital skills&#x27;:[
+ &#x27;JLPT · Japanese N3&#x27;,&#x27;EF SET · English C2, 71/100 (Mar 2024)&#x27;,&#x27;MyDIGITAL · Understanding Digital Transformation (Oct 2026)|P9SMKAS8PUX7&#x27;,&#x27;MyDIGITAL and Intel · AI Appreciate (Apr 2024)|WRRKLRSTR2&#x27;,&#x27;MyDIGITAL and Intel · AI Aware (Apr 2024)|WRRKLRSTR1&#x27;]
+};
+const filters = (id,list) =&gt; &#x27;&lt;div class=&quot;filters&quot; id=&quot;&#x27;+id+&#x27;&quot;&gt;&#x27;+list.map((x,i)=&gt;&#x27;&lt;button aria-pressed=&quot;&#x27;+(i===0)+&#x27;&quot;&gt;&#x27;+x+&#x27;&lt;/button&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/div&gt;&#x27;;
+document.querySelector(&#x27;#chapters&#x27;).innerHTML = `
+&lt;section id=&quot;work&quot; class=&quot;sheet&quot;&gt;
+ &lt;small&gt;01 &amp;nbsp; / &amp;nbsp; Projects and awards&lt;/small&gt;
+ &lt;h2&gt;Selected &lt;i&gt;work.&lt;/i&gt;&lt;/h2&gt;
+ &lt;article class=&quot;spread&quot; id=&quot;film&quot;&gt;
+  &lt;div class=&quot;duo&quot;&gt;${image(1)}${image(10)}&lt;/div&gt;
+  &lt;div&gt;&lt;small&gt;01.01 &amp;nbsp; / &amp;nbsp; Film editing&lt;/small&gt;
+  &lt;h3&gt;Warkah Pusaka&lt;/h3&gt;
+  &lt;p class=&quot;lead&quot;&gt;An old book. A grandfather’s shadow. A wayang kulit performance that should have ended years ago.&lt;/p&gt;
+  &lt;p&gt;I edited this Malay heritage short film with Nusa Atma. The challenge was deciding when to let the audience see what Ahboi sees, and when to leave the mystery in the shadows.&lt;/p&gt;
+  &lt;p&gt;&lt;b&gt;Gold Award · Top 3 in Short Film&lt;/b&gt;&lt;br&gt;DICE 4.0, Festival of Idea · PICC, Putrajaya&lt;br&gt;17–19 November 2026&lt;/p&gt;
+  &lt;a class=&quot;cta&quot; href=&quot;https://youtu.be/19UMs-PQ6v0&quot;&gt;▶ &amp;nbsp; Watch on YouTube ↗&lt;/a&gt;&lt;/div&gt;
+ &lt;/article&gt;
+ &lt;article class=&quot;spread reverse&quot; id=&quot;warisan&quot;&gt;
+  ${image(2,&#x27;tall&#x27;)}
+  &lt;div&gt;&lt;small&gt;01.02 &amp;nbsp; / &amp;nbsp; Lead designer&lt;/small&gt;&lt;h3&gt;Warisan Ritma&lt;/h3&gt;
+  &lt;p class=&quot;lead&quot;&gt;Eight districts of Terengganu, one board and a turtle to guide the way.&lt;/p&gt;
+  &lt;p&gt;I led design for Nusa Atma’s heritage board game. We combined augmented reality with local traditions, from squid jigging in Marang to spinning tops in Hulu Terengganu. The companion comic, &lt;i&gt;Lapan Petak Si Penyu&lt;/i&gt;, turns each district into an episode.&lt;/p&gt;
+  &lt;p&gt;&lt;b&gt;Second place · Creative Tourism&lt;/b&gt;&lt;br&gt;SENIVASI · Kota Kinabalu, Sabah · 2–3 December 2026&lt;/p&gt;
+  &lt;div class=&quot;links&quot;&gt;&lt;a href=&quot;https://sites.google.com/view/citrakala-officialstore&quot;&gt;Explore the project ↗&lt;/a&gt;&lt;button data-photo=&quot;13&quot;&gt;UniSZA announcement ↗&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;/article&gt;
+&lt;/section&gt;
+&lt;section class=&quot;ink spread&quot; id=&quot;ais&quot;&gt;
+ &lt;div class=&quot;radar&quot; aria-hidden=&quot;true&quot;&gt;&lt;span&gt;01&lt;/span&gt;&lt;span&gt;02&lt;/span&gt;&lt;span&gt;03&lt;/span&gt;&lt;/div&gt;
+ &lt;div&gt;&lt;small&gt;01.03 &amp;nbsp; / &amp;nbsp; Individual degree project · In development&lt;/small&gt;
+ &lt;h3&gt;Can I trust a vessel’s message?&lt;/h3&gt;
+ &lt;p&gt;&lt;b&gt;Smart Port Vessel Tracking Security Using ML-DSA-Based AIS Verification and SIEM-Based Security Monitoring&lt;/b&gt;&lt;/p&gt;
+ &lt;p&gt;My Python prototype generates Automatic Identification System (AIS) messages. The sender signs the data with ML-DSA-44 and the receiver checks the signature. In a local test, changing the signed data caused verification to fail.&lt;/p&gt;
+ &lt;p&gt;I tested TCP/IP transport and displayed three simulated vessels in Streamlit. I also sent test events to Wazuh. Next, I plan to compare signature size and verification time against ECDSA. The animated radar is illustrative. No live maritime data is used.&lt;/p&gt;
+ &lt;div class=&quot;links&quot;&gt;&lt;a class=&quot;cta&quot; href=&quot;#lab&quot;&gt;View lab evidence ↓&lt;/a&gt;&lt;a href=&quot;career.html#selected&quot;&gt;SOC investigation ↗&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class=&quot;lab ink&quot; id=&quot;lab&quot;&gt;
+ &lt;small&gt;01.03 / Research notebook &amp;nbsp; · &amp;nbsp; 14 December 2026&lt;/small&gt;
+ &lt;h3&gt;From a test log to a Wazuh alert&lt;/h3&gt;
+ &lt;div class=&quot;labgrid&quot;&gt;
+  &lt;div&gt;
+   &lt;p&gt;For this logging test, I generated two sample authentication events. Filtering Wazuh by &lt;code&gt;rule.groups: ais_pys&lt;/code&gt; returned both records.&lt;/p&gt;
+   &lt;dl class=&quot;results&quot;&gt;
+    &lt;dt&gt;Accepted&lt;/dt&gt;&lt;dd&gt;Rule 100101 · Level 3&lt;/dd&gt;
+    &lt;dt&gt;Rejected&lt;/dt&gt;&lt;dd&gt;Rule 100102 · Level 10&lt;/dd&gt;
+   &lt;/dl&gt;
+   &lt;p&gt;The higher level helps me find the rejection first. The test confirms that Wazuh can distinguish the two log entries. It does not measure detection accuracy or vessel throughput.&lt;/p&gt;
+  &lt;/div&gt;
+  ${framePhoto(21,&#x27;01 &amp;nbsp; / &amp;nbsp; AIS-PYS-Windows · Filtered Events view&#x27;,&#x27;screen&#x27;)}
+ &lt;/div&gt;
+ &lt;div class=&quot;labgrid secondary&quot;&gt;
+  ${framePhoto(22,&#x27;02 &amp;nbsp; / &amp;nbsp; Wazuh · Threat Hunting overview&#x27;,&#x27;screen&#x27;)}
+  &lt;div&gt;&lt;h4&gt;Two views, different questions&lt;/h4&gt;&lt;p&gt;The dashboard shows broader activity from the monitored agents. I use it to spot patterns, then open the filtered Events view to check individual rules. The dashboard total includes activity outside the AIS test.&lt;/p&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/section&gt;
+&lt;section class=&quot;sheet pair&quot;&gt;
+ &lt;article&gt;&lt;small&gt;01.04 &amp;nbsp; / &amp;nbsp; Solo diploma project · Grade A&lt;/small&gt;
+ &lt;h3&gt;EDUMATH&lt;/h3&gt;&lt;p&gt;I built an educational game for Year 1–3 pupils who need extra support with maths. I used Adobe Animate, Illustrator, Photoshop and Maya to combine movement, sound and video so learners could follow a concept in several ways.&lt;/p&gt;&lt;/article&gt;
+ &lt;article id=&quot;testing&quot;&gt;&lt;small&gt;01.05 &amp;nbsp; / &amp;nbsp; Software testing · 14 Nov 2026&lt;/small&gt;
+ &lt;h3&gt;Meja Marmar&lt;/h3&gt;&lt;p&gt;My partner and I competed as CloverX in World Best Tester. I supported testing as we identified around 20 bugs and placed &lt;b&gt;76th of 351 teams&lt;/b&gt;. One diner could view another diner’s tray, yet the separate receipt check passed. That distinction changed how I write up a finding.&lt;/p&gt;
+ &lt;details&gt;&lt;summary&gt;Read the test note&lt;/summary&gt;Team plan MEJ-TP-001 · MM-05. Expected access was limited to the owner. We observed another diner’s sent tray. This finding applies to the tested tray view only.&lt;/details&gt;&lt;/article&gt;
+&lt;/section&gt;
+&lt;section id=&quot;about&quot; class=&quot;sheet&quot;&gt;
+ &lt;small&gt;02 &amp;nbsp; / &amp;nbsp; Biography&lt;/small&gt;&lt;h2&gt;From &lt;i&gt;Aichi.&lt;/i&gt;&lt;/h2&gt;
+ &lt;div class=&quot;spread&quot;&gt;${image(5,&#x27;tall&#x27;)}
+ &lt;div&gt;&lt;p class=&quot;lead&quot;&gt;I grew up in Aichi, Japan. In Malaysia, I found my way into computing through design.&lt;/p&gt;
+ &lt;p&gt;Photoshop has been my favourite tool since I started designing in 2020. After my multimedia diploma, I chose a subject that felt unfamiliar. Cryptography is now both my favourite class and the one I find hardest.&lt;/p&gt;
+ &lt;h4&gt;2016–2020 · JENAN&lt;/h4&gt;SM Sultan Abdul Halim · SPM 2020 · Silver in art, PPD Kubang Pasu.
+ &lt;h4&gt;2021–2024 · UniSZA&lt;/h4&gt;Diploma Teknologi Maklumat (Multimedia) · CGPA 3.51/4.00 · Dean’s List five times.
+ &lt;h4&gt;2024–2027 · UniSZA, Besut&lt;/h4&gt;Ijazah Sarjana Muda Sains Komputer (Keselamatan Rangkaian Komputer) dengan Kepujian · Semester 5 · Current CGPA 3.30/4.00 · Expected graduation 2027.
+ &lt;/div&gt;&lt;/div&gt;
+ &lt;blockquote&gt;“A jack of all trades is a master of none, but oftentimes better than a master of one.”&lt;/blockquote&gt;
+ &lt;article id=&quot;experience&quot; class=&quot;spread reverse&quot;&gt;${image(6,&#x27;tall&#x27;)}
+ &lt;div&gt;&lt;small&gt;02.01 &amp;nbsp; / &amp;nbsp; Industry experience&lt;/small&gt;
+ &lt;h3&gt;Design at USM&lt;/h3&gt;
+ &lt;p&gt;I joined the Aerospace Business Unit at Universiti Sains Malaysia, Nibong Tebal, as a graphic design intern from October 2023 to March 2024. I handled social media, photography, video editing and event equipment. For the ABU convocation, I was the main designer and also worked on the PA system.&lt;/p&gt;
+ &lt;p&gt;Representing ABU at CREST’s upskilling grant event helped me learn how to speak with people outside academia. Through ABU, I met industry representatives from Samtec, Honda, Western Digital and Boeing. I continue to design for ABU on a freelance basis.&lt;/p&gt;
+ &lt;h4&gt;Independent work · Since 2023&lt;/h4&gt;I’ve designed for lecturers, friends and clients in the US and China through Freelancer.com. Working across time zones taught me to check the brief before opening Photoshop.&lt;/div&gt;&lt;/article&gt;
+&lt;/section&gt;
+&lt;section id=&quot;archive&quot; class=&quot;ink&quot;&gt;
+ &lt;small&gt;03 &amp;nbsp; / &amp;nbsp; Leadership and events&lt;/small&gt;&lt;h2&gt;Beyond &lt;i&gt;class.&lt;/i&gt;&lt;/h2&gt;
+ &lt;div class=&quot;pair&quot;&gt;&lt;p class=&quot;lead&quot;&gt;From balancing a society’s accounts to keeping the sound running at a student parliament.&lt;/p&gt;&lt;p&gt;I’ve worked in finance, media and administration. On some days I was behind a camera. On others I had to stand in front of the team and explain what we could afford.&lt;/p&gt;&lt;/div&gt;
+ &lt;nav class=&quot;journalnav&quot; aria-label=&quot;Photo stories&quot;&gt;&lt;a href=&quot;#sembang&quot;&gt;Sembang Santai ↓&lt;/a&gt;&lt;a href=&quot;#indonesia&quot;&gt;Indonesia ↓&lt;/a&gt;&lt;a href=&quot;#pmfik&quot;&gt;PMFIK ↓&lt;/a&gt;&lt;a href=&quot;#records&quot;&gt;Event list ↓&lt;/a&gt;&lt;/nav&gt;
+ &lt;article id=&quot;sembang&quot; class=&quot;story&quot;&gt;
+  &lt;small&gt;03.01 / UniSZA &amp;nbsp; · &amp;nbsp; Sembang Santai&lt;/small&gt;
+  &lt;h3&gt;A conversation on campus&lt;/h3&gt;
+  &lt;p class=&quot;lead&quot;&gt;Two moments from Sembang Santai with YB Dato’ Seri Diraja Dr. Zambry Abd Kadir.&lt;/p&gt;
+  &lt;div class=&quot;frames encounter&quot;&gt;
+   ${framePhoto(19,&#x27;01 / The group photograph&#x27;)}
+   ${framePhoto(20,&#x27;02 / A selfie with Dr. Zambry&#x27;)}
+  &lt;/div&gt;
+ &lt;/article&gt;
+ &lt;article id=&quot;indonesia&quot; class=&quot;story&quot;&gt;
+  &lt;small&gt;03.02 / International mobility &amp;nbsp; · &amp;nbsp; 25 April – 1 May 2026&lt;/small&gt;
+  &lt;h3&gt;Seven days in &lt;i&gt;Indonesia.&lt;/i&gt;&lt;/h3&gt;
+  &lt;p class=&quot;lead&quot;&gt;I represented my faculty through PMFIK at Universitas Padjadjaran and Universitas Muhammadiyah Tasikmalaya.&lt;/p&gt;
+  &lt;div class=&quot;frames travel&quot;&gt;
+   ${framePhoto(18,&#x27;01 / The flags at UNPAD&#x27;)}
+   ${framePhoto(16,&#x27;02 / Faculty of Mathematics and Natural Sciences&#x27;)}
+   ${framePhoto(17,&#x27;03 / PMFIK delegates at UMTAS&#x27;)}
+   ${framePhoto(14,&#x27;04 / International Student Mobility Summer Course Series&#x27;)}
+  &lt;/div&gt;
+ &lt;/article&gt;
+ &lt;article id=&quot;pmfik&quot; class=&quot;story&quot;&gt;
+  &lt;small&gt;03.03 / Student leadership &amp;nbsp; · &amp;nbsp; 2025–2026&lt;/small&gt;
+  &lt;h3&gt;Inside &lt;i&gt;PMFIK.&lt;/i&gt;&lt;/h3&gt;
+  &lt;p class=&quot;lead&quot;&gt;One committee, a year of events. I served as honorary treasurer and also worked with the MPP multimedia team at university events.&lt;/p&gt;
+  &lt;div class=&quot;frames campus&quot;&gt;
+   ${framePhoto(25,&#x27;01 / The PMFIK team&#x27;)}
+   ${framePhoto(23,&#x27;02 / Annual general meeting&#x27;)}
+   ${framePhoto(27,&#x27;03 / Google Industry Visit · Kuala Lumpur&#x27;)}
+   ${framePhoto(15,&#x27;04 / MPP · Parlimen Mahasiswa, 22–23 May&#x27;)}
+   ${framePhoto(24,&#x27;05 / School outreach · Future Leaders&#x27;)}
+   ${framePhoto(26,&#x27;06 / On the indoor court&#x27;)}
+  &lt;/div&gt;
+ &lt;/article&gt;
+ &lt;div class=&quot;story&quot; id=&quot;records&quot;&gt;&lt;small&gt;03.04 / Programme index&lt;/small&gt;&lt;h3&gt;Roles and events&lt;/h3&gt;&lt;/div&gt;
+ ${filters(&#x27;eventfilters&#x27;,[&#x27;All&#x27;,&#x27;Leadership&#x27;,&#x27;Visits&#x27;,&#x27;Outreach&#x27;,&#x27;Campus&#x27;])}
+ &lt;div id=&quot;events&quot;&gt;${events.map(([group,year,name,desc],i)=&gt;&#x27;&lt;details data-group=&quot;&#x27;+group+&#x27;&quot; &#x27;+(i===0?&#x27;open&#x27;:&#x27;&#x27;)+&#x27;&gt;&lt;summary&gt;&lt;small&gt;&#x27;+year+&#x27;&lt;/small&gt;&#x27;+name+&#x27;&lt;/summary&gt;&lt;p&gt;&#x27;+desc+&#x27;&lt;/p&gt;&lt;/details&gt;&#x27;).join(&#x27;&#x27;)}&lt;/div&gt;
+ &lt;h3 class=&quot;album&quot;&gt;Photo journal&lt;/h3&gt;&lt;p&gt;Open a frame to see the original in colour.&lt;/p&gt;
+ &lt;div class=&quot;gallery&quot;&gt;${[3,4,7,8,9,11,12,13].map(n=&gt;image(n)).join(&#x27;&#x27;)}&lt;/div&gt;
+&lt;/section&gt;
+&lt;section class=&quot;sheet&quot; id=&quot;skills&quot;&gt;
+ &lt;small&gt;04 &amp;nbsp; / &amp;nbsp; Skills and credentials&lt;/small&gt;&lt;h2&gt;My &lt;i&gt;toolkit.&lt;/i&gt;&lt;/h2&gt;
+ &lt;p&gt;Self-assessment · 1 beginner, 2 basic, 3 intermediate, 4 advanced, 5 expert.&lt;/p&gt;
+ ${filters(&#x27;skillfilters&#x27;,Object.keys(skills))}
+ &lt;div class=&quot;ratings&quot;&gt;&lt;/div&gt;
+ &lt;h3 class=&quot;album&quot;&gt;Training &amp;amp; recognition&lt;/h3&gt;
+ &lt;p&gt;&lt;a href=&quot;https://www.coursera.org/account/accomplishments/specialization/EOJB6J5AW9OM&quot;&gt;Google Cybersecurity Professional Certificate ↗&lt;/a&gt;&lt;/p&gt;
+ ${Object.entries(credentials).map(([group,items])=&gt;&#x27;&lt;details&gt;&lt;summary&gt;&#x27;+group+&#x27;&lt;/summary&gt;&lt;ul&gt;&#x27;+items.map(entry=&gt;{const [title,id]=entry.split(&#x27;|&#x27;);return &#x27;&lt;li&gt;&#x27;+title+(id?&#x27; &lt;code&gt;&#x27;+id+&#x27;&lt;/code&gt;&#x27;:&#x27;&#x27;)+&#x27;&lt;/li&gt;&#x27;}).join(&#x27;&#x27;)+&#x27;&lt;/ul&gt;&lt;/details&gt;&#x27;).join(&#x27;&#x27;)}
+&lt;/section&gt;
+&lt;a class=&quot;careerlink&quot; href=&quot;career.html&quot;&gt;&lt;small&gt;05 &amp;nbsp; / &amp;nbsp; CSA30203 &amp;nbsp; · &amp;nbsp; Career e-portfolio&lt;/small&gt;&lt;h2&gt;SOC &lt;i&gt;Analyst&lt;/i&gt; ↗&lt;/h2&gt;&lt;/a&gt;
+&lt;dialog aria-label=&quot;Photograph viewer&quot;&gt;&lt;button id=&quot;close&quot; aria-label=&quot;Close viewer&quot;&gt;×&lt;/button&gt;&lt;img alt=&quot;&quot;&gt;&lt;div&gt;&lt;button id=&quot;back&quot; aria-label=&quot;Previous image&quot;&gt;←&lt;/button&gt;&lt;span aria-live=&quot;polite&quot;&gt;&lt;/span&gt;&lt;button id=&quot;forward&quot; aria-label=&quot;Next image&quot;&gt;→&lt;/button&gt;&lt;/div&gt;&lt;/dialog&gt;`;
+
+let frame=0;
+function move(step){
+ frame=(frame+step+3)%3;
+ const [file,label,alt]=gallery[frame];
+ const photo=document.querySelector(&#x27;#photo&#x27;);
+ photo.src=&#x27;images/&#x27;+file+&#x27;.webp&#x27;;photo.alt=alt;
+ document.querySelector(&#x27;#caption&#x27;).textContent=&#x27;0&#x27;+(frame+1)+&#x27; / 03   &#x27;+label;
+ if(!matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches)
+   photo.animate([{opacity:.4},{opacity:1}],{duration:500});
+}
+document.querySelector(&#x27;#prev&#x27;).onclick=()=&gt;move(-1);
+document.querySelector(&#x27;#next&#x27;).onclick=()=&gt;move(1);
+const modal=document.querySelector(&#x27;dialog&#x27;);
+let current=0;
+function show(i){
+ current=(i+gallery.length)%gallery.length;
+ const [file,label,alt]=gallery[current];
+ modal.querySelector(&#x27;img&#x27;).src=&#x27;images/&#x27;+file+&#x27;.webp&#x27;;
+ modal.querySelector(&#x27;img&#x27;).alt=alt;
+ modal.querySelector(&#x27;img&#x27;).title=alt;
+ modal.querySelector(&#x27;span&#x27;).textContent=String(current+1).padStart(2,&#x27;0&#x27;)+&#x27; / &#x27;+gallery.length+&#x27; · &#x27;+label;
+ if(!modal.open)modal.showModal();
+}
+document.querySelectorAll(&#x27;[data-photo]&#x27;).forEach(b=&gt;b.onclick=()=&gt;show(+b.dataset.photo));
+modal.querySelector(&#x27;#close&#x27;).onclick=()=&gt;modal.close();
+modal.querySelector(&#x27;#back&#x27;).onclick=()=&gt;show(current-1);
+modal.querySelector(&#x27;#forward&#x27;).onclick=()=&gt;show(current+1);
+modal.onkeydown=e=&gt;{
+ if(e.key===&#x27;ArrowLeft&#x27;)show(current-1);
+ if(e.key===&#x27;ArrowRight&#x27;)show(current+1);
+};
+modal.onclick=e=&gt;{if(e.target===modal)modal.close()};
+function choose(selector,action){
+ const buttons=document.querySelectorAll(selector+&#x27; button&#x27;);
+ buttons.forEach(b=&gt;b.onclick=()=&gt;{
+   buttons.forEach(x=&gt;x.setAttribute(&#x27;aria-pressed&#x27;,x===b));
+   action(b.textContent);
+ });
+ buttons[0].click();
+}
+choose(&#x27;#eventfilters&#x27;,key=&gt;document.querySelectorAll(&#x27;#events details&#x27;).forEach(row=&gt;{
+ row.hidden=key!==&#x27;All&#x27;&amp;&amp;key!==row.dataset.group;
+}));
+choose(&#x27;#skillfilters&#x27;,key=&gt;{
+ document.querySelector(&#x27;.ratings&#x27;).innerHTML=skills[key].split(&#x27;|&#x27;).map(item=&gt;{
+   const value=item.slice(-1);
+   return &#x27;&lt;div&gt;&#x27;+item.slice(0,-2)+&#x27;&lt;b&gt;&#x27;+value+&#x27;/5&lt;/b&gt;&lt;div style=&quot;--score:&#x27;+value*20+&#x27;%&quot;&gt;&lt;/div&gt;&lt;/div&gt;&#x27;;
+ }).join(&#x27;&#x27;);
+});
+
+// The KZ title plays on entry. Direct links to sections bypass it.
+const opening=document.querySelector(&#x27;.opening&#x27;);
+const replay=document.querySelector(&#x27;.replay&#x27;);
+function finishIntro(){
+ opening.classList.remove(&#x27;run&#x27;);
+}
+function playIntro(){
+ if(matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches)return;
+ finishIntro();
+ void opening.offsetWidth;
+ opening.classList.add(&#x27;run&#x27;);
+}
+opening.addEventListener(&#x27;animationend&#x27;,e=&gt;{
+ if(e.animationName===&#x27;curtain&#x27;)finishIntro();
+});
+opening.addEventListener(&#x27;click&#x27;,finishIntro);
+window.addEventListener(&#x27;keydown&#x27;,finishIntro);
+window.addEventListener(&#x27;wheel&#x27;,finishIntro,{passive:true});
+window.addEventListener(&#x27;touchmove&#x27;,finishIntro,{passive:true});
+window.addEventListener(&#x27;hashchange&#x27;,finishIntro);
+replay.onclick=playIntro;
+if(!location.hash||location.hash===&#x27;#top&#x27;)playIntro();
+</textarea><a href="#start">All files ↑</a></section><section id="s6"><button>Copy code</button><h2>career.js</h2><textarea aria-label="career.js" spellcheck="false" readonly>// Section anchors match the eight components of the CSA30203 brief.
+const sources=[
+ [&#x27;Primark · SOC Analyst, job advertisement&#x27;,&#x27;https://jobs.smartrecruiters.com/Primark/744000164032889&#x27;],
+ [&#x27;Microsoft Learn · Security Operations Analyst Associate (SC-200)&#x27;,&#x27;https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/&#x27;],
+ [&#x27;NCS · Network &amp; Security Engineer, job advertisement&#x27;,&#x27;https://jobs.smartrecruiters.com/NCS3/6000000001498209-network-security-engineer&#x27;],
+ [&#x27;Cisco · CCNA exam topics&#x27;,&#x27;https://www.cisco.com/web/go/ccna/&#x27;],
+ [&#x27;OWASP · Application Security Verification Standard&#x27;,&#x27;https://asvs.owasp.org/&#x27;],
+ [&#x27;ISC2 · CSSLP experience requirements&#x27;,&#x27;https://www.isc2.org/Certifications/CSSLP/CSSLP-Experience-Requirements&#x27;],
+ [&#x27;NIST (2025) · Incident Response Recommendations and Considerations, SP 800-61 Rev. 3&#x27;,&#x27;https://csrc.nist.gov/pubs/sp/800/61/r3/final&#x27;],
+ [&#x27;Microsoft Learn · Summarize Sentinel incidents with Security Copilot&#x27;,&#x27;https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot-incident-summary&#x27;],
+ [&#x27;Microsoft Learn · Troubleshooting sign-in problems with Conditional Access&#x27;,&#x27;https://learn.microsoft.com/en-us/azure/active-directory/conditional-access/troubleshoot-conditional-access&#x27;],
+ [&#x27;NIST (2006) · Guide to Integrating Forensic Techniques into Incident Response, SP 800-86&#x27;,&#x27;https://csrc.nist.gov/pubs/sp/800/86/final&#x27;],
+ [&#x27;NIST (2024) · Module-Lattice-Based Digital Signature Standard, FIPS 204&#x27;,&#x27;https://csrc.nist.gov/pubs/fips/204/final&#x27;]
+];
+const ref=(...ids)=&gt;ids.map(i=&gt;&#x27;&lt;a class=&quot;ref&quot; aria-label=&quot;Reference &#x27;+i+&#x27;&quot; href=&quot;#r&#x27;+i+&#x27;&quot;&gt;[&#x27;+i+&#x27;]&lt;/a&gt;&#x27;).join(&#x27; &#x27;);
+const roles=[
+ [&#x27;SOC Analyst · My choice&#x27;,&#x27;Triage security alerts, correlate evidence, record the likely impact and escalate incidents.&#x27;,&#x27;SIEM queries, endpoint events, packet analysis and incident timelines.&#x27;,&#x27;Attention to detail, calm prioritisation and precise shift handovers.&#x27;,&#x27;My degree and Google training give me a starting point. SC-200 is a possible later credential.&#x27;,&#x27;Managed security services, retail and banking.&#x27;,&#x27;Junior analyst → Incident responder → Forensics specialist or SOC lead.&#x27;,ref(1,2,7)],
+ [&#x27;Network Security Engineer&#x27;,&#x27;Maintain secure connectivity, monitor equipment, review change requests and coordinate fixes.&#x27;,&#x27;TCP/IP, VLANs, VPNs, firewalls, routing and troubleshooting.&#x27;,&#x27;Change planning, teamwork and clear customer updates.&#x27;,&#x27;Networking degree or equivalent experience. CCNA is a practical foundation.&#x27;,&#x27;Telecoms, managed infrastructure and manufacturing.&#x27;,&#x27;Network support → Security engineer → Network security architect.&#x27;,ref(3,4)],
+ [&#x27;Application Security Engineer&#x27;,&#x27;Review designs, investigate access-control flaws, agree fixes with developers and verify the results.&#x27;,&#x27;Code review, application testing, API authorisation and threat modelling.&#x27;,&#x27;Constructive feedback, negotiation and reproducible reporting.&#x27;,&#x27;Software or computing background. CSSLP is a later option subject to experience requirements.&#x27;,&#x27;Fintech, software services and online retail.&#x27;,&#x27;Tester or developer → Application security engineer → Product security lead.&#x27;,ref(5,6)]
+];
+const gaps=[
+ [&#x27;Alert triage&#x27;,&#x27;SIEM and Wazuh · 3/5&#x27;,&#x27;Filtered accepted and rejected AIS test events in Wazuh and completed Google detection coursework. I have yet to own a live alert queue.&#x27;,&#x27;Moderate · Classify five lab events and defend each decision.&#x27;],
+ [&#x27;Incident response&#x27;,&#x27;2/5&#x27;,&#x27;My AIS prototype rejected altered signed data. I have limited practice deciding what to do next.&#x27;,&#x27;Major · Write two escalation notes with impact, evidence and next steps.&#x27;],
+ [&#x27;Traffic analysis&#x27;,&#x27;Wireshark · 2/5&#x27;,&#x27;My Cisco course and TCP sender/receiver test gave me network context. I still need to interpret a capture.&#x27;,&#x27;Major · Trace one normal session and explain a failed connection.&#x27;],
+ [&#x27;Digital forensics&#x27;,&#x27;2/5&#x27;,&#x27;MM-05 records a precise observation. I have little formal experience preserving evidence.&#x27;,&#x27;Major · Retain an original lab log, work on a copy and record collection details.&#x27;],
+ [&#x27;Automation&#x27;,&#x27;Python · 2/5&#x27;,&#x27;I used Python for simulated AIS messages and completed a Google automation course. Independent scripting is harder.&#x27;,&#x27;Moderate · Write a small event counter and check it against a manual tally.&#x27;],
+ [&#x27;Handover&#x27;,&#x27;Communication · 3/5, teamwork · 5/5&#x27;,&#x27;I presented financial records and coordinated media work at PMFIK. I still need technical handover practice.&#x27;,&#x27;Moderate · Ask a peer to reconstruct one incident from my notes.&#x27;]
+];
+const plans=[
+ [&#x27;Jan 2027&#x27;,&#x27;Preserve the first record&#x27;,&#x27;During the next FYP lab, save one normal and one altered-message result. Record time, source and what changed. Keep originals separate.&#x27;,&#x27;Two sanitised records and one evidence log.&#x27;],
+ [&#x27;Feb&#x27;,&#x27;Understand the connection&#x27;,&#x27;Use Wireshark on my local simulation. Compare a working TCP session with a failed connection and identify the last successful step.&#x27;,&#x27;Two annotated traces with a short explanation.&#x27;],
+ [&#x27;Mar–Apr&#x27;,&#x27;Make a triage decision&#x27;,&#x27;Work through a Microsoft Learn SC-200 investigation module. Compare five synthetic alerts against the original test logs in my Wazuh lab. Write two escalation notes.&#x27;,&#x27;Module record, five decisions with reasons and two incident briefs.&#x27;],
+ [&#x27;May&#x27;,&#x27;Check my analysis&#x27;,&#x27;Count verification outcomes in Python and compare the result with a manual count. Give a classmate one anonymised case to reconstruct.&#x27;,&#x27;A script tested on three inputs, peer feedback and a revised timeline.&#x27;],
+ [&#x27;Jun&#x27;,&#x27;Build an application portfolio&#x27;,&#x27;Publish two sanitised case studies, update my CV and speak to one SOC practitioner at a careers session. Compare three internship descriptions and apply to suitable openings.&#x27;,&#x27;Two reports, one conversation summary and a private application tracker.&#x27;]
+];
+const table=(cols,rows)=&gt;&#x27;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&#x27;+cols.map(col=&gt;&#x27;&lt;th scope=&quot;col&quot;&gt;&#x27;+col+&#x27;&lt;/th&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&#x27;+rows.map(row=&gt;&#x27;&lt;tr&gt;&#x27;+row.map((v,i)=&gt;i?&#x27;&lt;td data-label=&quot;&#x27;+cols[i]+&#x27;&quot;&gt;&#x27;+v+&#x27;&lt;/td&gt;&#x27;:&#x27;&lt;th scope=&quot;row&quot;&gt;&#x27;+v+&#x27;&lt;/th&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/tr&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/tbody&gt;&lt;/table&gt;&#x27;;
+const sections=[
+ [&#x27;background&#x27;,&#x27;Background&#x27;,&#x27;Why I changed fields&#x27;,`
+ &lt;img class=&quot;headshot&quot; src=&quot;images/portrait.webp&quot; alt=&quot;Akmal Hazim&quot;&gt;
+ &lt;p class=&quot;lead&quot;&gt;I started out editing images. Today I’m interested in reconstructing events from digital evidence.&lt;/p&gt;
+ &lt;p&gt;I’m Muhammad Akmal Hazim bin Elmi, a fifth-semester Computer Network Security student at Universiti Sultan Zainal Abidin, Besut. I completed a Diploma in Information Technology (Multimedia) at UniSZA in 2024 and expect to graduate with my honours degree in 2027.&lt;/p&gt;
+ &lt;p&gt;My USM design internship taught me how to listen to people outside my field. As a treasurer I learned to explain records that others needed to trust. In my degree I’ve used Linux, VLANs and Python, and started learning Wazuh. I enjoy comparing logs and using diagrams to make a sequence clear.&lt;/p&gt;
+ &lt;p&gt;Digital forensics interests me most. My first goal is a supervised Security Operations Centre (SOC) role where I can learn to investigate, document and escalate unusual activity.&lt;/p&gt;`],
+ [&#x27;careers&#x27;,&#x27;Career exploration&#x27;,&#x27;Three ways to investigate&#x27;,`
+ &lt;p class=&quot;lead&quot;&gt;A customer sees someone else’s order. Which part of that incident would I want to handle?&lt;/p&gt;
+ ${roles.map(([name,task,technical,personal,qualifications,sectors,path,refs])=&gt;&#x27;&lt;article&gt;&lt;h3&gt;&#x27;+name+&#x27;&lt;/h3&gt;&lt;p&gt;&#x27;+task+&#x27; &#x27;+refs+&#x27;&lt;/p&gt;&lt;dl&gt;&#x27;+[&#x27;Technical skills&#x27;,&#x27;Professional skills&#x27;,&#x27;Qualifications&#x27;,&#x27;Industries&#x27;,&#x27;Possible progression&#x27;].map((key,i)=&gt;&#x27;&lt;dt&gt;&#x27;+key+&#x27;&lt;/dt&gt;&lt;dd&gt;&#x27;+[technical,personal,qualifications,sectors,path][i]+&#x27;&lt;/dd&gt;&#x27;).join(&#x27;&#x27;)+&#x27;&lt;/dl&gt;&lt;/article&gt;&#x27;).join(&#x27;&#x27;)}
+ &lt;h3&gt;My comparison&lt;/h3&gt;
+ &lt;p&gt;Networking gives me the strongest head start because I already practise VLANs. Application security is closest to my Meja Marmar testing experience, although frequent code review would stretch my motivation. SOC work puts the part I enjoy most at the centre of the job. I can investigate who accessed what, reconstruct the sequence and pass useful evidence to the people who own the fix.&lt;/p&gt;
+ &lt;p&gt;These progression routes are possibilities. The job adverts are examples of responsibilities and may close.&lt;/p&gt;`],
+ [&#x27;selected&#x27;,&#x27;Selected career&#x27;,&#x27;What an alert can prove&#x27;,`
+ &lt;p class=&quot;lead&quot;&gt;In my vessel-tracking project, a receiver rejected a modified message. My next question was what I could honestly tell someone on the next shift.&lt;/p&gt;
+ &lt;p&gt;Primark’s SOC vacancy includes ticket management and triage. Microsoft’s analyst pathway connects investigation with querying telemetry across different systems. This combination appeals to me because my degree helps me understand the traffic and my design work helps me present evidence clearly. ${ref(1,2)}&lt;/p&gt;
+ &lt;h3&gt;Network security in practice&lt;/h3&gt;
+ &lt;p&gt;I would compare timestamps, source and destination addresses, ports and firewall decisions with endpoint and identity logs. An allowed connection tells me traffic reached a service. A separate application event tells me how the service treated the message. I would record the scope, preserve the evidence and escalate under the organisation’s incident process. ${ref(7,10)}&lt;/p&gt;
+ &lt;p&gt;&lt;a href=&quot;index.html#lab&quot;&gt;See my two Wazuh test records ↗&lt;/a&gt; · These records show how my lab rules classified a pair of sample events. The three scenarios below are a separate exercise.&lt;/p&gt;
+ &lt;div class=&quot;case&quot;&gt;&lt;small&gt;Interactive case · Illustrative data&lt;/small&gt;&lt;h3&gt;One receiver, three outcomes&lt;/h3&gt;
+ &lt;p&gt;Select an event to see how my investigation would change.&lt;/p&gt;
+ &lt;div class=&quot;filters&quot; id=&quot;scenario&quot;&gt;&lt;button aria-pressed=&quot;true&quot;&gt;Valid&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot;&gt;Rejected&lt;/button&gt;&lt;button aria-pressed=&quot;false&quot;&gt;Repeated&lt;/button&gt;&lt;/div&gt;
+ &lt;div id=&quot;finding&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+ &lt;p&gt;My prototype uses ML-DSA-44 signatures. With a trusted key, verification supports a conclusion about message integrity and origin. It cannot establish the vessel’s physical location or guarantee freshness. These are simulated cases, separate from live AIS radio traffic. ${ref(11)}&lt;/p&gt;`],
+ [&#x27;future&#x27;,&#x27;Future prospects&#x27;,&#x27;What changes next&#x27;,`
+ &lt;h3&gt;01 / AI-assisted investigations&lt;/h3&gt;
+ &lt;p&gt;Incident summaries can shorten the first read of a long case. I expect analysts to spend more time checking what an automated summary left out. In freelance design I saw demand change as AI tools spread. That experience makes me want to understand what I can verify independently. ${ref(8)}&lt;/p&gt;
+ &lt;p&gt;&lt;b&gt;Skills to develop&lt;/b&gt; · Query raw logs, verify timestamps and explain uncertainty. I would compare a summary against the source timeline and mark each unsupported claim.&lt;/p&gt;
+ &lt;h3&gt;02 / Cloud identity and access&lt;/h3&gt;
+ &lt;p&gt;A sign-in can involve a valid password, an unfamiliar device and a policy block. Analysts need to understand which decision actually stopped access before declaring an account compromised. ${ref(9)}&lt;/p&gt;
+ &lt;p&gt;&lt;b&gt;Skills to develop&lt;/b&gt; · Read cloud sign-in records, interpret conditional access results and correlate identity activity with endpoint and network logs. I would compare a blocked and a successful sign-in to the same application.&lt;/p&gt;`],
+ [&#x27;gaps&#x27;,&#x27;Skills and gaps&#x27;,&#x27;How ready am I?&#x27;,`
+ &lt;p class=&quot;lead&quot;&gt;I’m ready for supervised practice. My biggest gap is deciding when the evidence justifies escalation.&lt;/p&gt;&lt;p&gt;These are personal ratings from 1 (beginner) to 5 (expert). I use the gap column to describe what I still need to demonstrate.&lt;/p&gt;
+ ${table([&#x27;Requirement&#x27;,&#x27;Self-rating&#x27;,&#x27;Evidence and limits&#x27;,&#x27;Gap and next step&#x27;],gaps)}
+ &lt;p&gt;My strongest transferable skill is switching between roles. As an editor I notice sequence, as a tester I compare expected and actual behaviour, and as a treasurer I keep records another person can check.&lt;/p&gt;`],
+ [&#x27;plan&#x27;,&#x27;Development plan&#x27;,&#x27;A six-month trial&#x27;,`
+ &lt;p&gt;I currently have no regular cybersecurity study time outside class. My proposed plan uses existing project sessions and coursework. I’ll review progress at the end of each month and carry unfinished tasks into the next available lab.&lt;/p&gt;
+ ${plans.map(([month,title,task,proof])=&gt;&#x27;&lt;article&gt;&lt;small&gt;&#x27;+month+&#x27;&lt;/small&gt;&lt;h3&gt;&#x27;+title+&#x27;&lt;/h3&gt;&lt;p&gt;&#x27;+task+&#x27;&lt;/p&gt;&lt;b&gt;Evidence&lt;/b&gt; · &#x27;+proof+&#x27;&lt;/article&gt;&#x27;).join(&#x27;&#x27;)}
+ &lt;p&gt;After completing Google’s Cybersecurity Professional Certificate, I want to test whether SOC work suits me through practical exercises before paying for an exam. SecurityX and DataX are longer-term interests. My choice will depend on whether I move toward security operations or data analysis. ${ref(2)}&lt;/p&gt;
+ &lt;p&gt;&lt;b&gt;Five-year direction&lt;/b&gt; · I hope to work for an international company overseas, ideally in Europe. Switzerland interests me. For an internship, I’d prioritise overseas experience if practical, then a local placement close to family.&lt;/p&gt;`],
+ [&#x27;reflection&#x27;,&#x27;Reflection&#x27;,&#x27;Empathy and evidence&#x27;,`
+ &lt;p class=&quot;lead&quot;&gt;I can feel sorry for someone who may have broken a rule. That makes it especially important for me to apply the same standard of evidence to everyone.&lt;/p&gt;
+ &lt;p&gt;When someone offers a convincing explanation, I might want to give them the benefit of the doubt. In a SOC I would record their account separately from the log evidence, use the agreed escalation criteria and ask for a second review when uncertain.&lt;/p&gt;
+ &lt;p&gt;I chose computer network security to explore another side of computing. I still find programming hard to enjoy. Preparing my research proposal showed me how easily I could name an algorithm without explaining what a fair comparison would measure. The same lesson applies to alerts. I need to explain how I reached a conclusion.&lt;/p&gt;
+ &lt;p&gt;I used to think mainly about stopping unwanted traffic. I now see how much network security depends on keeping enough evidence to reconstruct an event. My experience editing film, documenting test results and working with teams gives me a starting point. My first step is to use my next project session to compare two verification results and write down what each one proves.&lt;/p&gt;
+ &lt;p&gt;My family is what I’m proudest of. I want a career with international opportunities that still leaves room for the people who supported me.&lt;/p&gt;`],
+ [&#x27;evidence&#x27;,&#x27;Evidence and references&#x27;,&#x27;Records and sources&#x27;,`
+ &lt;h3&gt;My evidence&lt;/h3&gt;&lt;ul&gt;
+ &lt;li&gt;&lt;a href=&quot;https://www.coursera.org/account/accomplishments/specialization/EOJB6J5AW9OM&quot;&gt;Google Cybersecurity Professional Certificate ↗&lt;/a&gt; · Training in detection, response and automation.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#testing&quot;&gt;CloverX test record MM-05&lt;/a&gt; · A documented boundary between two access checks.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#lab&quot;&gt;Wazuh lab screenshots&lt;/a&gt; · Accepted and rejected AIS test events, plus the monitoring dashboard.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#ais&quot;&gt;AIS prototype&lt;/a&gt; · Signature verification and planned performance comparison.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#indonesia&quot;&gt;International mobility&lt;/a&gt; · PMFIK representation at UNPAD and UMTAS.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#pmfik&quot;&gt;PMFIK and MPP photo journal&lt;/a&gt; · Committee work, outreach and industry exposure.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#archive&quot;&gt;Leadership and outreach&lt;/a&gt; · Financial records, communication and teamwork.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#warisan&quot;&gt;Warisan Ritma&lt;/a&gt; · University announcement and design work.&lt;/li&gt;
+ &lt;li&gt;&lt;a href=&quot;index.html#skills&quot;&gt;Course record and language credentials&lt;/a&gt; · Includes my Cisco Networking Academy course.&lt;/li&gt;
+ &lt;/ul&gt;&lt;h3&gt;References&lt;/h3&gt;&lt;ol&gt;${sources.map(([title,url],i)=&gt;&#x27;&lt;li id=&quot;r&#x27;+(i+1)+&#x27;&quot;&gt;&lt;a href=&quot;&#x27;+url+&#x27;&quot;&gt;&#x27;+title+&#x27; ↗&lt;/a&gt;&lt;/li&gt;&#x27;).join(&#x27;&#x27;)}&lt;/ol&gt;`]
+];
+sections.forEach(([id,name,title,body],i)=&gt;{
+ const letter=&#x27;ABCDEFGH&#x27;[i];
+ document.querySelector(&#x27;#contents&#x27;).insertAdjacentHTML(&#x27;beforeend&#x27;,&#x27;&lt;a href=&quot;#&#x27;+id+&#x27;&quot;&gt;&#x27;+letter+&#x27; · &#x27;+name+&#x27;&lt;/a&gt;&#x27;);
+ document.querySelector(&#x27;#essay&#x27;).insertAdjacentHTML(&#x27;beforeend&#x27;,&#x27;&lt;section id=&quot;&#x27;+id+&#x27;&quot;&gt;&lt;small&gt;&#x27;+letter+&#x27; / &#x27;+name+&#x27;&lt;/small&gt;&lt;h2&gt;&#x27;+title+&#x27;&lt;/h2&gt;&#x27;+body+&#x27;&lt;/section&gt;&#x27;);
+});
+const decisions=[
+ [&#x27;09:14:00 · Signature valid&#x27;,&#x27;Record the normal event. The signed bytes match the trusted key. I cannot infer that the position itself is accurate.&#x27;],
+ [&#x27;09:14:03 · Verification failed&#x27;,&#x27;Keep the rejected message and check the expected key and data format. Compare nearby failures before escalating possible tampering. A failure alone does not identify an attacker.&#x27;],
+ [&#x27;09:14:10 · Valid signature, duplicate payload&#x27;,&#x27;Check sequence, time and receiver logs. A duplicate might be a retransmission or replay. I need freshness evidence to tell them apart.&#x27;]
+];
+const options=document.querySelectorAll(&#x27;#scenario button&#x27;);
+options.forEach((button,i)=&gt;button.onclick=()=&gt;{
+ options.forEach(el=&gt;el.setAttribute(&#x27;aria-pressed&#x27;,el===button));
+ document.querySelector(&#x27;#finding&#x27;).innerHTML=&#x27;&lt;h4&gt;&#x27;+decisions[i][0]+&#x27;&lt;/h4&gt;&#x27;+decisions[i][1];
+});
+options[0].click();
+</textarea><a href="#start">All files ↑</a></section><section id="s7"><button>Copy code</button><h2>kz.svg</h2><textarea aria-label="kz.svg" spellcheck="false" readonly>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 68 68&quot;&gt;&lt;rect width=&quot;68&quot; height=&quot;68&quot; rx=&quot;12&quot; fill=&quot;#101010&quot;/&gt;&lt;g transform=&quot;translate(1 3)&quot; fill=&quot;#fff&quot;&gt;&lt;path d=&quot;M3 10H13V28L26 10H38L22 31L38 54H26L13 35V54H3Z&quot;/&gt;&lt;path d=&quot;M42 10H63V19L45 45H63V54H42L35 44L52 19H35Z&quot;/&gt;&lt;/g&gt;&lt;/svg&gt;</textarea><a href="#start">All files ↑</a></section><script>document.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const t=b.parentElement.querySelector('textarea');t.select();try{await navigator.clipboard.writeText(t.value);b.textContent="Copied"}catch{b.textContent=document.execCommand("copy")?"Copied":"Press Ctrl/Cmd + C"}setTimeout(()=>b.textContent="Copy code",2500)})</script></body></html>
