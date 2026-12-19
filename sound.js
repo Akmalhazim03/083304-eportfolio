@@ -1,9 +1,9 @@
-/* KEMALZIM — sound update 2. Original, embedded sound effects.
+/* KEMALZIM — autoplay update. Original, embedded sound effects.
    Replace sound.js; keep sound.css and nocturne-in-transit.mp3. */
 (() => {
   'use strict';
   if (document.querySelector('.kz-sound')) return;
-  const key = 'kemalzim:audio:v3';
+  const key = 'kemalzim:audio:auto:v1';
   const base = new URL('.', document.currentScript.src);
   const musicURL = new URL('nocturne-in-transit.mp3', base).href;
   // Self-contained MP3 samples, playable without Web Audio / extra requests.
@@ -18,7 +18,8 @@
   music.setAttribute('aria-hidden', 'true');
   document.body.append(music);
   const fx = {};
-  let wanted = stored.enabled === true, starting = false, token = 0, restored = false;
+  let wanted = stored.enabled !== false, starting = false, token = 0, restored = false;
+  let blocked = false, failed = false;
   let activeFx = null, duckTimer = null, fxToken = 0;
   const button = document.createElement('button');
   button.type = 'button';
@@ -28,11 +29,11 @@
   document.body.append(button);
   const label = button.querySelector('.kz-sound-label');
 
-  function render(failed = false) {
+  function render() {
     const playing = wanted && !music.paused && !starting;
     button.setAttribute('aria-pressed', String(playing));
-    label.textContent = failed ? 'Retry sound' : starting ? 'Loading…' : playing ? 'Sound on' : 'Sound off';
-    button.title = playing ? 'Mute music and sound effects' : 'Play music and sound effects';
+    label.textContent = playing ? 'Sound on' : blocked ? 'Tap for sound' : failed ? 'Retry sound' : starting ? 'Loading…' : 'Sound off';
+    button.title = playing ? 'Mute music and sound effects' : blocked ? 'Click anywhere to start sound' : 'Play music and sound effects';
   }
   function save() {
     try { sessionStorage.setItem(key, JSON.stringify({
@@ -52,8 +53,8 @@
   music.addEventListener('pause', () => render());
   music.addEventListener('error', () => {
     if (!wanted) return;
-    wanted = false; starting = false; token++;
-    stopFx(); save(); render(true);
+    starting = false; blocked = false; failed = true; token++;
+    stopFx(); save(); render();
   });
   function setMusicVolume(v) { try { music.volume = v; } catch {} }
   function stopFx() {
@@ -100,53 +101,76 @@
       Promise.resolve(audio.play()).catch(release);
     } catch { release(); }
   }
-  async function enable(interactive = false) {
-    wanted = true; starting = true;
+  // Try audible playback immediately. If a browser requires a gesture,
+  // remember the intent (not a mute preference), and retry on the first click.
+  async function enable(effect = null) {
+    if (document.hidden) return;
+    wanted = true; starting = true; blocked = false; failed = false;
     const id = ++token;
     render();
     if (!music.getAttribute('src')) music.src = musicURL;
     else if (music.error) music.load();
     try {
-      // Both play() calls are synchronous with the click, before awaiting.
       const playing = music.play();
-      if (interactive) playFx('ident');
+      // Must be called synchronously within a trusted gesture on strict browsers.
+      if (effect) playFx(effect);
       await playing;
       if (id !== token) { if (!wanted || document.hidden) music.pause(); return; }
       starting = false; save(); render();
-    } catch {
+    } catch (error) {
       if (id !== token) return;
-      wanted = false; starting = false; stopFx(); save(); render(interactive);
+      starting = false;
+      blocked = error && error.name === 'NotAllowedError';
+      failed = !blocked;
+      stopFx(); render();
     }
   }
   function disable() {
-    token++; wanted = false; starting = false;
+    token++; wanted = false; starting = false; blocked = false; failed = false;
     music.pause(); stopFx(); save(); render();
   }
-  button.addEventListener('click', () => wanted ? disable() : enable(true));
-  // Capture clicks before a control opens a dialog or changes the page.
+  button.addEventListener('click', () => {
+    if (wanted && !music.paused && !blocked) disable();
+    else enable('ident');
+  });
+  function effectFor(el) {
+    if (!el) return null;
+    if (el.matches('.replay')) return 'ident';
+    if (el.matches('[data-photo],#prev,#next,#back,#forward,#close')) return 'shutter';
+    if (el.matches('header a, .cta, .journalnav a, #contents a, .careerlink')) return 'scene';
+    return 'tick';
+  }
+  // If autoplay is blocked, any ordinary click/tap starts sound; no separate
+  // sound-button click is required. Never override an intentional mute.
   document.addEventListener('click', e => {
-    if (!wanted || !e.isTrusted) return;
-    const el = e.target instanceof Element ? e.target.closest('button, a, summary') : null;
-    if (!el || el === button || el.closest('.kz-sound')) return;
-    if (el.matches('.replay')) playFx('ident');
-    else if (el.matches('[data-photo],#prev,#next,#back,#forward,#close')) playFx('shutter');
-    else if (el.matches('header a, .cta, .journalnav a, #contents a, .careerlink')) playFx('scene');
-    else playFx('tick');
+    if (!wanted || !e.isTrusted || document.hidden) return;
+    const target = e.target instanceof Element ? e.target : null;
+    if (target && (target === button || target.closest('.kz-sound'))) return;
+    const el = target ? target.closest('button, a, summary') : null;
+    const effect = effectFor(el);
+    if (blocked || (music.paused && !failed)) enable(effect || 'ident');
+    else if (!music.paused && effect) playFx(effect);
   }, true);
   document.addEventListener('keydown', e => {
-    if (wanted && e.isTrusted && ['ArrowLeft','ArrowRight'].includes(e.key) && document.querySelector('dialog[open]')) playFx('shutter');
+    if (!wanted || !e.isTrusted || document.hidden || e.repeat) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || ['Shift','Control','Alt','Meta','Escape','Tab'].includes(e.key)) return;
+    // A focused sound button handles its own Enter/Space click.
+    if (e.target instanceof Element && (e.target === button || e.target.closest('.kz-sound'))) return;
+    const gallery = ['ArrowLeft','ArrowRight'].includes(e.key) && document.querySelector('dialog[open]');
+    if (blocked || (music.paused && !failed)) enable(gallery ? 'shutter' : 'ident');
+    else if (gallery && !music.paused) playFx('shutter');
   });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) {
       token++; starting = false; save(); music.pause(); stopFx();
-    } else if (wanted) enable(false);
+    } else if (wanted) enable();
   });
   window.addEventListener('pagehide', () => {
     save(); token++; starting = false; music.pause(); stopFx();
   });
   window.addEventListener('pageshow', e => {
-    if (e.persisted && wanted && !document.hidden) enable(false);
+    if (e.persisted && wanted && !document.hidden) enable();
   });
   render();
-  if (wanted && !document.hidden) enable(false);
+  if (wanted && !document.hidden) enable(document.querySelector('.opening.run') ? 'ident' : null);
 })();
